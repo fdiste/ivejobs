@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:23:00+00:00",
+ "generated_at": "2026-12-01T00:09:03+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -216,7 +216,7 @@
    "type": "Private",
    "careers_url": "https://childandfamily.org/careers/",
    "status": "ok",
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Christ Child House",
@@ -237,7 +237,7 @@
    "type": "Private",
    "careers_url": "https://dabsj.org/careers/",
    "status": "ok",
-   "matched": 3
+   "matched": 1
   },
   {
    "name": "Eagle Village",
@@ -363,7 +363,7 @@
    "type": "Private",
    "careers_url": "https://orchards.org/careers/",
    "status": "ok",
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Samaritas",
@@ -460,8 +460,7 @@
    "name": "Keweenaw Bay Indian Community",
    "type": "Tribal",
    "careers_url": "https://www.kbic-nsn.gov/careers/",
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+   "status": "ok",
    "matched": 0
   },
   {
@@ -667,7 +666,7 @@
     "Berrien"
    ],
    "city": "Benton Harbor",
-   "posted": "2026-11-16",
+   "posted": "2026-11-30",
    "closes": null,
    "continuous": true,
    "roles": [
@@ -721,7 +720,7 @@
     "Kalkaska"
    ],
    "city": "Traverse City",
-   "posted": "2026-11-17",
+   "posted": "2026-11-30",
    "closes": null,
    "continuous": true,
    "roles": [
@@ -1326,7 +1325,7 @@
     "Ottawa"
    ],
    "city": "Holland",
-   "posted": "2026-11-19",
+   "posted": "2026-11-30",
    "closes": null,
    "continuous": true,
    "roles": [
@@ -2245,36 +2244,18 @@
    "url": "https://www.ccsem.org/job-postings#case-manager-foster-care"
   },
   {
-   "title": "Case Manager- Benton Harbor Area",
-   "agency": "D.A. Blodgett-St. John's",
+   "title": "Child Welfare Specialist",
+   "agency": "Child and Family Charities (Lansing)",
    "employer_type": "Private",
-   "counties": [
-    "Berrien"
-   ],
-   "city": "Benton Harbor",
-   "posted": "2026-11-24",
+   "counties": [],
+   "city": null,
+   "posted": null,
    "closes": null,
    "continuous": null,
    "roles": [
     "Foster Care Worker"
    ],
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4422057"
-  },
-  {
-   "title": "Case Manager- Kalamazoo Area",
-   "agency": "D.A. Blodgett-St. John's",
-   "employer_type": "Private",
-   "counties": [
-    "Kalamazoo"
-   ],
-   "city": "Kalamazoo",
-   "posted": "2026-11-24",
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4439744"
+   "url": "https://childandfamily.org/wp-content/uploads/2025/04/09-25-2024_2_42_12_Job-Posting-Child-Welfare-Specialist-22.pdf"
   },
   {
    "title": "Child Welfare Supervisor",
@@ -2284,7 +2265,7 @@
     "Kent"
    ],
    "city": "Grand Rapids",
-   "posted": "2026-11-24",
+   "posted": "2026-11-30",
    "closes": null,
    "continuous": null,
    "roles": [
@@ -2814,6 +2795,20 @@
     "Adoption Worker"
    ],
    "url": "https://secure7.saashr.com/ta/6043457.careers?ShowJob=654778501"
+  },
+  {
+   "title": "Foster Care & Licensing Social Worker \u2013 Full-Time",
+   "agency": "Orchards Children's Services",
+   "employer_type": "Private",
+   "counties": [],
+   "city": null,
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Home Licensing/GROW Trainer"
+   ],
+   "url": "https://orchards.org/wp-content/uploads/2026/05/FOSTER-CARELICENSING-SOCIAL-WORKER.pdf"
   },
   {
    "title": "Foster Care Case Manager - Ann Arbor",
