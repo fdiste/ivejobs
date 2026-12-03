@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:06:22+00:00",
+ "generated_at": "2026-12-03T13:34:02+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -132,7 +132,7 @@
    "type": "MDHHS",
    "status": "ok",
    "careers_url": "https://www.governmentjobs.com/careers/michigan/mdhhs",
-   "matched": 72
+   "matched": 73
   },
   {
    "name": "Adoption Option",
@@ -244,7 +244,7 @@
    "type": "Private",
    "careers_url": "https://eaglevillage.org/careers/",
    "status": "ok",
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Ennis Center for Children",
@@ -370,7 +370,7 @@
    "type": "Private",
    "careers_url": "https://samaritas.org/apply-now/",
    "status": "ok",
-   "matched": 5
+   "matched": 4
   },
   {
    "name": "Spaulding for Children",
@@ -434,7 +434,7 @@
    "type": "Private",
    "careers_url": "https://www.wolverinehs.org/join-our-team/careers/employment-opportunities/",
    "status": "ok",
-   "matched": 4
+   "matched": 5
   },
   {
    "name": "Bay Mills Indian Community",
@@ -523,7 +523,7 @@
  ],
  "jobs": [
   {
-   "title": "Alger County CPS & Foster Care Services Specialist 9-12",
+   "title": "Alger County Case Manager - Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -534,8 +534,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4629423-0"
   },
@@ -574,7 +573,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4643266-0"
   },
   {
-   "title": "Antrim County CPS & Foster Care Services Specialist 9-12",
+   "title": "Antrim County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -585,8 +584,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4629846-0"
   },
@@ -625,7 +623,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4625597-0"
   },
   {
-   "title": "Bay County CPS & Foster Care Services Specialist 9-12",
+   "title": "Bay County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -636,13 +634,12 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4644445-0"
   },
   {
-   "title": "Benzie/Manistee County CPS & Foster Care Services Specialist 9-12",
+   "title": "Benzie/Manistee County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -654,8 +651,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4636163-0"
   },
@@ -693,23 +689,6 @@
     "Services Specialist 9-11 (Foster Care Case Manager)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/5079832-0"
-  },
-  {
-   "title": "CPS & Foster Care Services Specialist 9-12",
-   "agency": "MDHHS",
-   "employer_type": "MDHHS",
-   "counties": [
-    "Emmet"
-   ],
-   "city": "Petoskey",
-   "posted": "2025-12-17",
-   "closes": null,
-   "continuous": true,
-   "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
-   ],
-   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5175053-0"
   },
   {
    "title": "CPS & Foster Care Services Specialist 9-12 - Grand Traverse/Leelanau/Kalkaska County",
@@ -764,6 +743,22 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4614693-0"
   },
   {
+   "title": "Case Manager - Service Specialist 9-12",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Emmet"
+   ],
+   "city": "Petoskey",
+   "posted": "2025-12-17",
+   "closes": null,
+   "continuous": true,
+   "roles": [
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5175053-0"
+  },
+  {
    "title": "Cass County CPS & Foster Care Services Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
@@ -781,7 +776,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4538323-0"
   },
   {
-   "title": "Cheboygan County CPS & Foster Care Services Specialist 9-12",
+   "title": "Cheboygan County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -792,13 +787,12 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4644496-0"
   },
   {
-   "title": "Chippewa/Luce/Mackinac County CPS & Foster Care Services Specialist 9-12",
+   "title": "Chippewa/Luce/Mackinac County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -811,8 +805,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4632746-0"
   },
@@ -834,7 +827,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/5155700-0"
   },
   {
-   "title": "Clinton/Eaton County CPS & Foster Care Services Specialist 9-12",
+   "title": "Clinton/Eaton County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -846,8 +839,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4644532-0"
   },
@@ -921,7 +913,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4636149-0"
   },
   {
-   "title": "Gogebic/Ontonagon/Iron County Services Specialist 9-12",
+   "title": "Gogebic/Ontonagon/Iron Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -958,7 +950,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4643288-0"
   },
   {
-   "title": "Huron/Tuscola County CPS & Foster Care Services Specialist 9-12",
+   "title": "Huron/Tuscola County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -970,8 +962,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4644571-0"
   },
@@ -992,7 +983,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4644963-0"
   },
   {
-   "title": "Iosco/Alcona County CPS & Foster Care Services Specialist 9-12",
+   "title": "Iosco/Alcona County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -1004,44 +995,9 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4632702-0"
-  },
-  {
-   "title": "Jackson County CPS & Foster Care Services Specialist 9-12",
-   "agency": "MDHHS",
-   "employer_type": "MDHHS",
-   "counties": [
-    "Jackson"
-   ],
-   "city": "Jackson",
-   "posted": "2026-11-05",
-   "closes": null,
-   "continuous": true,
-   "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
-   ],
-   "url": "https://www.governmentjobs.com/careers/michigan/jobs/4614601-0"
-  },
-  {
-   "title": "Kalamazoo County CPS & Foster Care Services Specialist 9-12",
-   "agency": "MDHHS",
-   "employer_type": "MDHHS",
-   "counties": [
-    "Kalamazoo"
-   ],
-   "city": "Kalamazoo",
-   "posted": "2026-11-05",
-   "closes": null,
-   "continuous": true,
-   "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
-   ],
-   "url": "https://www.governmentjobs.com/careers/michigan/jobs/4590797-0"
   },
   {
    "title": "Kent County CPS & Foster Care Services Specialist 9-12",
@@ -1061,7 +1017,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4617130-0"
   },
   {
-   "title": "Lake County CPS & Foster Care Services Specialist 9-12",
+   "title": "Lake County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -1072,13 +1028,12 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4644912-0"
   },
   {
-   "title": "Lapeer County CPS & Foster Care Services Specialist 9-12",
+   "title": "Lapeer County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -1089,27 +1044,9 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4636359-0"
-  },
-  {
-   "title": "Lenawee County CPS & Foster Care Services Specialist 9-12",
-   "agency": "MDHHS",
-   "employer_type": "MDHHS",
-   "counties": [
-    "Lenawee"
-   ],
-   "city": "Adrian",
-   "posted": "2026-09-30",
-   "closes": null,
-   "continuous": true,
-   "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
-   ],
-   "url": "https://www.governmentjobs.com/careers/michigan/jobs/4625400-0"
   },
   {
    "title": "Livingston County CPS & Foster Care Services Specialist 9-12",
@@ -1129,24 +1066,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4625667-0"
   },
   {
-   "title": "Macomb County CPS & Foster Care Services Specialist 9-12",
-   "agency": "MDHHS",
-   "employer_type": "MDHHS",
-   "counties": [
-    "Macomb"
-   ],
-   "city": "Clinton Township",
-   "posted": "2026-11-05",
-   "closes": null,
-   "continuous": true,
-   "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
-   ],
-   "url": "https://www.governmentjobs.com/careers/michigan/jobs/4590858-0"
-  },
-  {
-   "title": "Marquette County CPS & Foster Care Services Specialist 9-12",
+   "title": "Marquette County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -1157,13 +1077,12 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4643154-0"
   },
   {
-   "title": "Mason County CPS & Foster Care Services Specialist 9-12",
+   "title": "Mason County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -1174,8 +1093,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4636336-0"
   },
@@ -1214,7 +1132,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4625679-0"
   },
   {
-   "title": "Montcalm and Ionia County CPS & Foster Care Services Specialist 9-12",
+   "title": "Montcalm and Ionia County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -1226,8 +1144,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4632793-0"
   },
@@ -1249,7 +1166,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4617464-0"
   },
   {
-   "title": "Newaygo County CPS & Foster Care Services Specialist 9-12",
+   "title": "Newaygo County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -1260,8 +1177,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4629865-0"
   },
@@ -1283,7 +1199,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4617111-0"
   },
   {
-   "title": "Oceana County CPS & Foster Care Services Specialist 9-12",
+   "title": "Oceana County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -1294,13 +1210,12 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4643311-0"
   },
   {
-   "title": "Otsego/Crawford/Oscoda County CPS & Foster Care Services Specialist 9-12",
+   "title": "Otsego/Crawford/Oscoda County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -1313,8 +1228,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4629858-0"
   },
@@ -1336,7 +1250,7 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4614617-0"
   },
   {
-   "title": "Presque Isle County CPS & Foster Care Services Specialist 9-12",
+   "title": "Presque Isle County Case Manager - Service Specialist 9-12",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
    "counties": [
@@ -1347,8 +1261,7 @@
    "closes": null,
    "continuous": true,
    "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)",
-    "Services Specialist 9-11 (Foster Care Case Manager)"
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/4634848-0"
   },
@@ -1386,6 +1299,86 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/5090139-0"
   },
   {
+   "title": "Services Specialist 9-12 (Jackson County)",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Jackson"
+   ],
+   "city": "Jackson",
+   "posted": "2026-11-05",
+   "closes": null,
+   "continuous": true,
+   "roles": [
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/4614601-0"
+  },
+  {
+   "title": "Services Specialist 9-12 (Kalamazoo County)",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Kalamazoo"
+   ],
+   "city": "Kalamazoo",
+   "posted": "2026-11-05",
+   "closes": null,
+   "continuous": true,
+   "roles": [
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/4590797-0"
+  },
+  {
+   "title": "Services Specialist 9-12 (Lenawee County)",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Lenawee"
+   ],
+   "city": "Adrian",
+   "posted": "2026-09-30",
+   "closes": null,
+   "continuous": true,
+   "roles": [
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/4625400-0"
+  },
+  {
+   "title": "Services Specialist 9-12 (Macomb County)",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Macomb"
+   ],
+   "city": "Clinton Township",
+   "posted": "2026-11-05",
+   "closes": null,
+   "continuous": true,
+   "roles": [
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/4590858-0"
+  },
+  {
+   "title": "Services Specialist 9-12 (North Central - Wayne County)",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Wayne"
+   ],
+   "city": "Detroit",
+   "posted": "2026-10-13",
+   "closes": null,
+   "continuous": true,
+   "roles": [
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5140377-0"
+  },
+  {
    "title": "Services Specialist 9-12 - Centralized Intake Unit - Kent County",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
@@ -1416,22 +1409,6 @@
     "Services Specialist 9-11 (Centralized Intake Unit)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/2649582-0"
-  },
-  {
-   "title": "Services Specialist 9-12 - North Central - Wayne County",
-   "agency": "MDHHS",
-   "employer_type": "MDHHS",
-   "counties": [
-    "Wayne"
-   ],
-   "city": "Detroit",
-   "posted": "2026-10-13",
-   "closes": null,
-   "continuous": true,
-   "roles": [
-    "Services Specialist 9-11 (CPS Investigator/On Going)"
-   ],
-   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5140377-0"
   },
   {
    "title": "Services Specialist 9-12 - South Central - Wayne County",
@@ -1561,6 +1538,22 @@
     "Services Specialist Assistant 8-10 (Family Teams Support)"
    ],
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/5242903-0"
+  },
+  {
+   "title": "Services Specialist Assistant 8-E10 - Dickinson County",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Dickinson"
+   ],
+   "city": "Iron Mountain",
+   "posted": "2026-12-02",
+   "closes": "2026-12-09",
+   "continuous": false,
+   "roles": [
+    "Services Specialist Assistant 8-10 (Family Teams Support)"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5537576-0"
   },
   {
    "title": "Services Specialist Assistant 8-E10 - Family Team Support (FTS) - Macomb County",
@@ -1819,6 +1812,22 @@
    "agency": "Bethany Christian Services",
    "employer_type": "Private",
    "counties": [
+    "Kent"
+   ],
+   "city": "Grand Rapids",
+   "posted": "2026-12-02",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://recruiting2.ultipro.com/BET1001BTHCS/JobBoard/855728a0-f315-46e7-8c3d-e7994a0f4190/OpportunityDetail?opportunityId=63062c87-f955-46a0-bd71-5aa89c8cba9c"
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Bethany Christian Services",
+   "employer_type": "Private",
+   "counties": [
     "Kalamazoo"
    ],
    "city": "Kalamazoo",
@@ -1909,22 +1918,6 @@
     "Foster Care Worker"
    ],
    "url": "https://recruiting2.ultipro.com/BET1001BTHCS/JobBoard/855728a0-f315-46e7-8c3d-e7994a0f4190/OpportunityDetail?opportunityId=442fd918-8f54-41ba-a0b0-747c43ff6d46"
-  },
-  {
-   "title": "Foster Care Case Manager",
-   "agency": "Bethany Christian Services",
-   "employer_type": "Private",
-   "counties": [
-    "Kent"
-   ],
-   "city": "Grand Rapids",
-   "posted": "2026-11-17",
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://recruiting2.ultipro.com/BET1001BTHCS/JobBoard/855728a0-f315-46e7-8c3d-e7994a0f4190/OpportunityDetail?opportunityId=63062c87-f955-46a0-bd71-5aa89c8cba9c"
   },
   {
    "title": "Foster Care Clerk",
@@ -2275,6 +2268,22 @@
     "Program Supervisor (Adoption, Foster Care, Licensing)"
    ],
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4658319"
+  },
+  {
+   "title": "Foster Care Licensing Coordinator",
+   "agency": "Eagle Village",
+   "employer_type": "Private",
+   "counties": [
+    "Osceola"
+   ],
+   "city": "Hersey",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Home Licensing/GROW Trainer"
+   ],
+   "url": "https://secure.entertimeonline.com/ta/6146940.careers?ShowJob=772167201"
   },
   {
    "title": "Adoption Specialist",
@@ -2864,23 +2873,6 @@
    "url": "https://samaritas.clearcompany.com/careers/jobs/b62f2eea-5a37-2993-907a-9ef2719cafc2"
   },
   {
-   "title": "Independent Youth Case Manager - Full Time - Kalamazoo, MI",
-   "agency": "Samaritas",
-   "employer_type": "Private",
-   "counties": [
-    "Kalamazoo",
-    "Van Buren"
-   ],
-   "city": "Kalamazoo, Portage, Comstock, Mattawan, Vicksburg",
-   "posted": null,
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://samaritas.clearcompany.com/careers/jobs/2cbf2623-9ae9-6126-2cfe-51ab968bf37b"
-  },
-  {
    "title": "Refugee Independent Living Coach - Full Time - Lansing, MI",
    "agency": "Samaritas",
    "employer_type": "Private",
@@ -3009,6 +3001,22 @@
     "Foster Care Worker"
    ],
    "url": "https://www.paycomonline.net/v4/ats/web.php/portal/517963537913420AE48133188025F47A/jobs/1299"
+  },
+  {
+   "title": "Foster Care Services Case Manager Salary of 50,000",
+   "agency": "Wolverine Human Services",
+   "employer_type": "Private",
+   "counties": [
+    "Genesee"
+   ],
+   "city": "Flint",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/517963537913420AE48133188025F47A/jobs/680"
   },
   {
    "title": "Foster Care Supervisor Starting 60,000",
