@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:34:02+00:00",
+ "generated_at": "2026-12-04T19:45:47+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -132,7 +132,7 @@
    "type": "MDHHS",
    "status": "ok",
    "careers_url": "https://www.governmentjobs.com/careers/michigan/mdhhs",
-   "matched": 73
+   "matched": 74
   },
   {
    "name": "Adoption Option",
@@ -202,7 +202,7 @@
    "type": "Private",
    "careers_url": "https://www.cfsnwmi.org/careers",
    "status": "ok",
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Child & Family Services of the Upper Peninsula",
@@ -1299,6 +1299,22 @@
    "url": "https://www.governmentjobs.com/careers/michigan/jobs/5090139-0"
   },
   {
+   "title": "Services Program Manager 14 - Western Wayne County",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Wayne"
+   ],
+   "city": "Inkster",
+   "posted": "2026-12-03",
+   "closes": "2026-12-10",
+   "continuous": false,
+   "roles": [
+    "Services Program Manager 14- Children's Services Supervisor"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5567707-0"
+  },
+  {
    "title": "Services Specialist 9-12 (Jackson County)",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
@@ -2159,7 +2175,7 @@
    "roles": [
     "Program Supervisor (Adoption, Foster Care, Licensing)"
    ],
-   "url": "https://careers-ccwestmi.icims.com/jobs/1703/foster-care-supervisor/job"
+   "url": "https://careers-ccwestmi.icims.com/jobs/1834/foster-care-supervisor/job"
   },
   {
    "title": "Foster Care Team Lead",
@@ -2238,6 +2254,22 @@
     "Foster Care Worker"
    ],
    "url": "https://www.ccsem.org/job-postings#case-manager-foster-care"
+  },
+  {
+   "title": "Foster Care Specialist",
+   "agency": "Child & Family Services of Northwestern Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Grand Traverse"
+   ],
+   "city": "Traverse City",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://secure.entertimeonline.com/ta/ChildFamily.careers?ShowJob=906117650"
   },
   {
    "title": "Child Welfare Specialist",
