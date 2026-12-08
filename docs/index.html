@@ -13,7 +13,9 @@
   }
   * { box-sizing: border-box; }
   body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
-  header { background: #12324f; color: #fff; padding: 22px 24px 18px; }
+  header { background: #12324f; color: #fff; padding: 18px 24px; display: flex; align-items: center; gap: 18px; }
+  header .logo { width: 84px; height: 84px; flex: 0 0 auto; border-radius: 50%; box-shadow: 0 0 0 2px rgba(255,255,255,.9); }
+  @media (max-width: 600px) { header { gap: 12px; padding: 14px 16px; } header .logo { width: 60px; height: 60px; } }
   header h1 { margin: 0 0 4px; font-size: 1.45rem; }
   header p { margin: 0; color: #c9d6e3; font-size: .92rem; }
   header a { color: #fff; }
@@ -98,10 +100,13 @@
 </head>
 <body>
 <header>
+  <img class="logo" src="logo.png" width="84" height="84" alt="Michigan Title IV-E Child Welfare Fellowship logo">
+  <div>
   <h1>Michigan Title IV-E Eligible Job Postings</h1>
   <p>Open MDHHS, private agency, and tribal agency positions that match the
     <a href="https://michildwelfare.org/employment/" target="_blank" rel="noopener">Title IV-E Child Welfare Fellowship eligible positions list</a>.
     Last updated <strong id="updated"></strong>.</p>
+  </div>
 </header>
 <main>
   <div class="notice"><strong>Verify before accepting:</strong> Postings are matched automatically by job title and description.
