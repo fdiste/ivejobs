@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from . import geo
 from .eligible import load_eligible_positions
 from .matching import Matcher
-from .paths import CONFIG_DIR, DOCS_DIR, TEMPLATE_DIR
+from .paths import CONFIG_DIR, DATA_DIR, DOCS_DIR, TEMPLATE_DIR
 from .sources import ATS_FETCHERS, neogov
 
 
@@ -153,10 +153,14 @@ def main(argv=None):
         "eligible": eligible,
         "sources": sorted(sources, key=lambda s: (type_order.get(s["type"], 9), s["name"].lower())),
         "jobs": out_jobs,
+        "counties": geo.MI_COUNTIES,
+        # County outlines for the "Openings by county" map (made once by tools/make_county_map.py).
+        "map": json.loads((DATA_DIR / "mi_county_paths.json").read_text(encoding="utf-8")),
     }
 
     DOCS_DIR.mkdir(exist_ok=True)
-    (DOCS_DIR / "jobs.json").write_text(json.dumps(data, indent=1), encoding="utf-8")
+    # The map outlines are only needed by the page, not the downloadable data.
+    (DOCS_DIR / "jobs.json").write_text(json.dumps({k: v for k, v in data.items() if k != "map"}, indent=1), encoding="utf-8")
     payload = json.dumps(data).replace("</", "<\\/")
     html = (TEMPLATE_DIR / "index.html").read_text(encoding="utf-8").replace("__DATA__", payload)
     (DOCS_DIR / "index.html").write_text(html, encoding="utf-8")

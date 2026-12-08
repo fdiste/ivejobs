@@ -61,6 +61,44 @@
   .pager button[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; cursor: default; }
   .pager button:disabled:not([aria-current]) { opacity: .45; cursor: default; }
   .pager .gap { color: var(--muted); padding: 0 2px; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin: 0 0 16px; }
+  .tabs button { font: inherit; font-weight: 600; padding: 9px 16px; border: 1px solid transparent; border-bottom: 0; border-radius: 8px 8px 0 0;
+    background: none; color: var(--muted); cursor: pointer; margin-bottom: -1px; }
+  .tabs button:hover { color: var(--accent); }
+  .tabs button[aria-selected="true"] { background: var(--card); border-color: var(--line); color: var(--text); }
+  .county-tools { display: flex; gap: 18px; align-items: flex-end; flex-wrap: wrap; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+  .county-tools label { display: flex; flex-direction: column; font-size: .78rem; font-weight: 600; color: var(--muted); gap: 4px; text-transform: uppercase; letter-spacing: .03em; }
+  .county-tools label.check { flex-direction: row; align-items: center; text-transform: none; font-weight: 400; color: var(--text); font-size: .9rem; letter-spacing: 0; }
+  .county-tools select { font: inherit; padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--text); min-width: 170px; }
+  #countyTable td.num, #countyTable th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  #countyTable td.barcell { width: 38%; min-width: 140px; }
+  .bar { height: 12px; background: var(--accent); border-radius: 0 4px 4px 0; min-width: 2px; }
+  #countyTable tr.zero td { color: var(--muted); }
+  #countyTable td a { color: var(--accent); font-weight: 600; text-decoration: none; } #countyTable td a:hover { text-decoration: underline; }
+  .map-card { display: grid; grid-template-columns: minmax(0, 560px) minmax(220px, 1fr); gap: 20px; align-items: start;
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin: 12px 0 4px; position: relative; }
+  .map-card svg { width: 100%; height: auto; display: block; }
+  .map-card path.cty { stroke: #fff; stroke-width: .8; stroke-linejoin: round; cursor: default; }
+  .map-card path.cty.has { cursor: pointer; }
+  .map-card path.cty:focus { outline: none; }
+  .map-side h2 { font-size: 1rem; margin: 0 0 6px; } .map-side p { margin: 0 0 12px; font-size: .88rem; color: var(--muted); }
+  .legend { display: flex; flex-direction: column; gap: 5px; font-size: .88rem; margin-bottom: 14px; }
+  .legend span { display: flex; align-items: center; gap: 8px; }
+  .legend i { width: 22px; height: 14px; border-radius: 3px; display: inline-block; }
+  .top-list { margin: 0; padding-left: 20px; font-size: .9rem; } .top-list li { margin-bottom: 2px; }
+  .map-tip { position: absolute; pointer-events: none; background: #1d2430; color: #fff; font-size: .84rem; line-height: 1.35;
+    padding: 7px 10px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.2); white-space: nowrap; z-index: 5; }
+  .map-tip b { display: block; font-size: .9rem; }
+  @media (max-width: 900px) {
+    .map-card { grid-template-columns: 1fr; }
+    /* Keep the county list a compact table on phones (the job list turns into cards). */
+    #countyTable { display: table; font-size: .88rem; } #countyTable thead { display: table-header-group; }
+    #countyTable tbody { display: table-row-group; } #countyTable tr { display: table-row; padding: 0; }
+    #countyTable th, #countyTable td { display: table-cell; padding: 6px 6px; border-bottom: 1px solid var(--line); }
+    #countyTable th { white-space: normal; font-size: .7rem; }
+    #countyTable td[data-label]::before { content: none; }
+    #countyTable .barcell { display: none; }
+  }
   footer { color: var(--muted); font-size: .82rem; text-align: center; margin-top: 26px; }
   @media (max-width: 900px) {
     .filters { grid-template-columns: 1fr 1fr; } .filters label.search { grid-column: 1 / -1; }
@@ -82,6 +120,12 @@
   <div class="notice"><strong>Verify before accepting:</strong> Postings are matched automatically by job title and description.
     Per the Fellowship, please verify every position with your university's Title IV-E Program Coordinator before accepting an offer.</div>
 
+  <nav class="tabs" role="tablist" aria-label="Views">
+    <button type="button" role="tab" id="tab-jobs" aria-controls="panel-jobs" aria-selected="true">Job postings</button>
+    <button type="button" role="tab" id="tab-county" aria-controls="panel-county" aria-selected="false" tabindex="-1">Openings by county</button>
+  </nav>
+
+  <div id="panel-jobs" role="tabpanel" aria-labelledby="tab-jobs">
   <section class="filters" aria-label="Filters">
     <label class="search">Search<input id="q" type="search" placeholder="Title, agency, city, county…"></label>
     <label>Employer type<select id="type"><option value="">All</option><option>MDHHS</option><option>Private</option><option>Tribal</option></select></label>
@@ -121,6 +165,39 @@
   </table>
   <div id="empty" class="empty" hidden>No postings match these filters.</div>
   <nav id="pager" class="pager" aria-label="Pages"></nav>
+  </div>
+
+  <div id="panel-county" role="tabpanel" aria-labelledby="tab-county" hidden>
+    <section class="county-tools" aria-label="County view options">
+      <label>Employer type<select id="cType"><option value="">All</option><option>MDHHS</option><option>Private</option><option>Tribal</option></select></label>
+      <label class="check"><input id="cZero" type="checkbox" checked> Show counties with no openings</label>
+    </section>
+    <div class="map-card">
+      <svg id="miMap" role="img" aria-labelledby="mapTitle"><title id="mapTitle">Map of Michigan counties shaded by number of open postings</title></svg>
+      <div class="map-side">
+        <h2>Open postings by county</h2>
+        <p id="cCountMap"></p>
+        <div class="legend" id="mapLegend" aria-label="Map key"></div>
+        <p>Point to a county for its counts; click or tap a shaded county to see its postings. The table below lists every county.</p>
+        <h2>Most openings</h2>
+        <ol class="top-list" id="topList"></ol>
+      </div>
+      <div id="mapTip" class="map-tip" hidden></div>
+    </div>
+    <div class="summary"><span id="cCount"></span></div>
+    <table id="countyTable">
+      <thead><tr>
+        <th data-key="county">County</th>
+        <th data-key="total" class="num">Openings</th>
+        <th data-key="total" class="barcell" aria-hidden="true"></th>
+        <th data-key="MDHHS" class="num">MDHHS</th>
+        <th data-key="Private" class="num">Private agency</th>
+        <th data-key="Tribal" class="num">Tribal agency</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="muted" id="cNote"></p>
+  </div>
 
   <details id="eligible">
     <summary>Eligible positions list (from michildwelfare.org)</summary>
@@ -283,6 +360,129 @@
   $("radius").addEventListener("input", () => { if (origin) { page = 1; render(); } });
 
   render();
+
+  // ---- "Openings by county" tab: open postings per county (past closing dates left out). A posting that serves
+  // several counties (common for MDHHS) counts once in each, so county totals can add up to more than the postings. ----
+  const ALL_COUNTIES = DATA.counties || [...new Set(jobs.flatMap(j => j.counties))].sort();
+  // Map key: one blue hue, light to dark (validated ordinal ramp); counties with no openings are neutral gray.
+  const BINS = [[0, 0, "#e4e7ec", "None"], [1, 1, "#84b9f3", "1"], [2, 3, "#4f9aea", "2–3"], [4, 7, "#2370cd", "4–7"],
+                [8, 14, "#1757ac", "8–14"], [15, Infinity, "#0e3d7e", "15 or more"]];
+  const binFor = n => BINS.find(([lo, hi]) => n >= lo && n <= hi);
+  const svgNS = "http://www.w3.org/2000/svg", MAP = DATA.map;
+  if (MAP) {
+    const svg = $("miMap");
+    svg.setAttribute("viewBox", MAP.viewBox);
+    Object.entries(MAP.counties).forEach(([name, d]) => {
+      const path = document.createElementNS(svgNS, "path");
+      path.setAttribute("d", d); path.setAttribute("class", "cty"); path.dataset.county = name;
+      svg.appendChild(path);
+    });
+    $("mapLegend").innerHTML = BINS.map(([, , color, label]) => `<span><i style="background:${color}"></i>${label}</span>`).join("");
+  } else {
+    document.querySelector(".map-card").hidden = true;
+  }
+  let countyCounts = {};
+  function tipText(name) {
+    const r = countyCounts[name] || {total: 0};
+    const parts = ["MDHHS", "Private", "Tribal"].filter(t => r[t]).map(t => `${r[t]} ${t === "MDHHS" ? "MDHHS" : t.toLowerCase()}`);
+    return `<b>${esc(name)} County</b>${r.total} open posting${r.total === 1 ? "" : "s"}${parts.length ? ` (${parts.join(", ")})` : ""}`;
+  }
+  function showTip(path, evt) {
+    const tip = $("mapTip"), card = document.querySelector(".map-card").getBoundingClientRect();
+    tip.innerHTML = tipText(path.dataset.county); tip.hidden = false;
+    const box = path.getBoundingClientRect();
+    const x = evt && evt.clientX ? evt.clientX : box.left + box.width / 2, y = evt && evt.clientY ? evt.clientY : box.top + box.height / 2;
+    let left = x - card.left + 14, top = y - card.top + 14;
+    if (left + tip.offsetWidth > card.width - 6) left = x - card.left - tip.offsetWidth - 14;
+    tip.style.left = left + "px"; tip.style.top = top + "px";
+  }
+  function goToCounty(name) {
+    $("county").value = name; $("type").value = $("cType").value; page = 1;
+    showTab("jobs"); render();
+    $("count").scrollIntoView({behavior: "smooth", block: "start"});
+  }
+  if (MAP) {
+    const svg = $("miMap");
+    svg.addEventListener("mousemove", e => { const p = e.target.closest("path.cty"); if (p) showTip(p, e); else $("mapTip").hidden = true; });
+    svg.addEventListener("mouseleave", () => $("mapTip").hidden = true);
+    // Highlight outline drawn on top of all counties (moving the county itself would disturb mouse events).
+    const hl = document.createElementNS(svgNS, "path");
+    hl.setAttribute("fill", "none"); hl.setAttribute("stroke", "#1d2430"); hl.setAttribute("stroke-width", "2");
+    hl.setAttribute("stroke-linejoin", "round"); hl.style.pointerEvents = "none"; svg.appendChild(hl);
+    const highlight = p => hl.setAttribute("d", p ? p.getAttribute("d") : "");
+    svg.addEventListener("mouseover", e => highlight(e.target.closest("path.cty")));
+    svg.addEventListener("mouseleave", () => highlight(null));
+    svg.addEventListener("focusin", e => highlight(e.target.closest("path.cty")));
+    svg.addEventListener("focusout", () => highlight(null));
+    svg.addEventListener("focusin", e => { const p = e.target.closest("path.cty"); if (p) showTip(p); });
+    svg.addEventListener("focusout", () => $("mapTip").hidden = true);
+    svg.addEventListener("click", e => { const p = e.target.closest("path.cty.has"); if (p) goToCounty(p.dataset.county); });
+    svg.addEventListener("keydown", e => { const p = e.target.closest("path.cty.has"); if (p && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); goToCounty(p.dataset.county); } });
+  }
+  let cSortKey = "total", cSortDir = -1;
+  function renderCounties() {
+    const type = $("cType").value, showZero = $("cZero").checked;
+    const open = jobs.filter(j => (!j.closes || j.closes >= today) && (!type || j.employer_type === type));
+    const counts = Object.fromEntries(ALL_COUNTIES.map(c => [c, {county: c, total: 0, MDHHS: 0, Private: 0, Tribal: 0}]));
+    open.forEach(j => j.counties.forEach(c => { const r = counts[c] || (counts[c] = {county: c, total: 0, MDHHS: 0, Private: 0, Tribal: 0}); r.total++; r[j.employer_type]++; }));
+    countyCounts = counts;
+    if (MAP) document.querySelectorAll("#miMap path.cty").forEach(p => {
+      const n = (counts[p.dataset.county] || {total: 0}).total;
+      p.setAttribute("fill", binFor(n)[2]);
+      p.classList.toggle("has", n > 0);
+      if (n > 0) { p.setAttribute("tabindex", "0"); p.setAttribute("role", "button"); p.setAttribute("aria-label", `${p.dataset.county} County: ${n} open posting${n === 1 ? "" : "s"}`); }
+      else { p.removeAttribute("tabindex"); p.removeAttribute("role"); p.removeAttribute("aria-label"); }
+    });
+    $("topList").innerHTML = Object.values(counts).filter(r => r.total).sort((a, b) => b.total - a.total || a.county.localeCompare(b.county))
+      .slice(0, 5).map(r => `<li>${esc(r.county)}: ${r.total}</li>`).join("");
+    let rows = Object.values(counts).filter(r => showZero || r.total);
+    rows.sort((a, b) => cSortKey === "county" ? a.county.localeCompare(b.county) * cSortDir
+      : (a[cSortKey] - b[cSortKey]) * cSortDir || a.county.localeCompare(b.county));
+    const max = Math.max(1, ...rows.map(r => r.total));
+    const cell = n => n ? n : '<span class="muted">0</span>';
+    $("countyTable").tBodies[0].innerHTML = rows.map(r => `<tr class="${r.total ? "" : "zero"}">
+      <td data-label="County">${r.total ? `<a href="#" data-county="${esc(r.county)}" title="Show ${esc(r.county)} County postings">${esc(r.county)}</a>` : esc(r.county)}</td>
+      <td data-label="Openings" class="num"><strong>${r.total}</strong></td>
+      <td class="barcell" aria-hidden="true">${r.total ? `<div class="bar" style="width:${(r.total / max * 100).toFixed(1)}%" title="${esc(r.county)}: ${r.total} opening${r.total === 1 ? "" : "s"}"></div>` : ""}</td>
+      <td data-label="MDHHS" class="num">${cell(r.MDHHS)}</td>
+      <td data-label="Private agency" class="num">${cell(r.Private)}</td>
+      <td data-label="Tribal agency" class="num">${cell(r.Tribal)}</td></tr>`).join("");
+    const withJobs = Object.values(counts).filter(r => r.total).length;
+    const noCounty = open.filter(j => !j.counties.length).length;
+    $("cCount").textContent = `${open.length} open posting${open.length === 1 ? "" : "s"}${type ? ` (${type === "MDHHS" ? "MDHHS" : type.toLowerCase() + " agency"})` : ""} in ${withJobs} of ${ALL_COUNTIES.length} counties`;
+    $("cCountMap").textContent = $("cCount").textContent + ".";
+    $("cNote").textContent = "Postings that serve more than one county are counted in each county they serve."
+      + (noCounty ? ` ${noCounty} posting${noCounty === 1 ? " doesn't" : "s don't"} list a county and ${noCounty === 1 ? "isn't" : "aren't"} counted.` : "")
+      + " Postings past their closing date are not counted.";
+    document.querySelectorAll("#countyTable th[data-key]").forEach(th => th.setAttribute("aria-sort", th.dataset.key === cSortKey && th.textContent ? (cSortDir > 0 ? "ascending" : "descending") : "none"));
+  }
+  document.querySelectorAll("#countyTable th[data-key]").forEach(th => th.addEventListener("click", () => {
+    if (cSortKey === th.dataset.key) cSortDir = -cSortDir; else { cSortKey = th.dataset.key; cSortDir = th.dataset.key === "county" ? 1 : -1; }
+    renderCounties();
+  }));
+  ["cType", "cZero"].forEach(id => $(id).addEventListener("input", renderCounties));
+  $("countyTable").addEventListener("click", e => {
+    const a = e.target.closest("a[data-county]");
+    if (!a) return;
+    e.preventDefault();
+    goToCounty(a.dataset.county);
+  });
+
+  function showTab(name) {
+    ["jobs", "county"].forEach(t => {
+      const on = t === name;
+      $("tab-" + t).setAttribute("aria-selected", on); $("tab-" + t).tabIndex = on ? 0 : -1; $("panel-" + t).hidden = !on;
+    });
+    if (name === "county") renderCounties();
+    history.replaceState(null, "", name === "county" ? "#by-county" : location.pathname + location.search);
+  }
+  document.querySelector(".tabs").addEventListener("click", e => { const b = e.target.closest("[role=tab]"); if (b) showTab(b.id.slice(4)); });
+  document.querySelector(".tabs").addEventListener("keydown", e => {
+    if (!["ArrowLeft", "ArrowRight"].includes(e.key)) return;
+    const next = document.activeElement.id === "tab-jobs" ? "county" : "jobs";
+    showTab(next); $("tab-" + next).focus();
+  });
+  if (location.hash === "#by-county") showTab("county");
 
   const el = DATA.eligible;
   $("eligibleMeta").innerHTML = `Source: <a href="${esc(el.source)}" target="_blank" rel="noopener">${esc(el.source)}</a> · retrieved ${esc(new Date(el.fetched_at).toLocaleDateString("en-US", {dateStyle: "medium"}))}.`;
