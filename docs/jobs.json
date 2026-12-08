@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T00:35:16+00:00",
+ "generated_at": "2026-12-08T13:48:22+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -135,6 +135,13 @@
    "matched": 74
   },
   {
+   "name": "Adoption and Foster Care Specialists",
+   "type": "Private",
+   "careers_url": "https://www.adoption-specialists.org",
+   "status": "manual",
+   "matched": 0
+  },
+  {
    "name": "Adoption Option",
    "type": "Private",
    "careers_url": "https://jobs.appone.com/adoptionoptioninc",
@@ -142,11 +149,39 @@
    "matched": 3
   },
   {
+   "name": "American Adoptions",
+   "type": "Private",
+   "careers_url": "https://www.americanadoptions.com",
+   "status": "manual",
+   "matched": 0
+  },
+  {
+   "name": "Arbor Circle",
+   "type": "Private",
+   "careers_url": "https://arborcircle.org/careers/",
+   "status": "ok",
+   "matched": 1
+  },
+  {
+   "name": "Axess Family Services (formerly Family & Community Services)",
+   "type": "Private",
+   "careers_url": "https://axessfamilyservices.org/join/",
+   "status": "ok",
+   "matched": 4
+  },
+  {
    "name": "Bethany Christian Services",
    "type": "Private",
    "careers_url": "https://bethany.org/about-us/careers",
    "status": "ok",
    "matched": 15
+  },
+  {
+   "name": "Catholic Charities Diocese of Kalamazoo",
+   "type": "Private",
+   "careers_url": "https://www.ccdok.org/employment-opportunities",
+   "status": "manual",
+   "matched": 0
   },
   {
    "name": "Catholic Charities of Ingham, Eaton & Clinton (St. Vincent)",
@@ -173,6 +208,13 @@
    "name": "Catholic Charities of Southeast Michigan",
    "type": "Private",
    "careers_url": "https://www.ccsem.org/job-postings",
+   "status": "ok",
+   "matched": 1
+  },
+  {
+   "name": "Catholic Charities Washtenaw County",
+   "type": "Private",
+   "careers_url": "https://ccwcwashtenaw.org/careers/",
    "status": "ok",
    "matched": 1
   },
@@ -254,6 +296,13 @@
    "matched": 15
   },
   {
+   "name": "Families Through Adoption",
+   "type": "Private",
+   "careers_url": "https://familiesthroughadoption.org",
+   "status": "manual",
+   "matched": 0
+  },
+  {
    "name": "Family & Children Services (Kalamazoo)",
    "type": "Private",
    "careers_url": "https://fcsource.org/careers/",
@@ -284,7 +333,7 @@
   {
    "name": "Fostering Futures",
    "type": "Private",
-   "careers_url": "http://www.ffkids.org/career",
+   "careers_url": "https://www.ffkids.org/career",
    "status": "ok",
    "matched": 1
   },
@@ -303,6 +352,27 @@
    "matched": 0
   },
   {
+   "name": "Genesis Youth Services",
+   "type": "Private",
+   "careers_url": "https://genesisyouthservices.com",
+   "status": "manual",
+   "matched": 0
+  },
+  {
+   "name": "Grant Me Hope",
+   "type": "Private",
+   "careers_url": "https://grantmehope.org/employment/",
+   "status": "ok",
+   "matched": 0
+  },
+  {
+   "name": "Greater Hopes Family Services",
+   "type": "Private",
+   "careers_url": "https://greaterhopes.org/careers/",
+   "status": "ok",
+   "matched": 0
+  },
+  {
    "name": "Guiding Harbor",
    "type": "Private",
    "careers_url": "https://recruiting.paylocity.com/Recruiting/Jobs/All/81a0676b-18a4-4f7c-8fac-f6149b1bce02/Guiding-Harbor",
@@ -315,6 +385,13 @@
    "careers_url": "https://www.hatw.org/employment-opportunities",
    "status": "ok",
    "matched": 1
+  },
+  {
+   "name": "Heart for Home",
+   "type": "Private",
+   "careers_url": "https://www.heartforhome.info/jobopportunities",
+   "status": "ok",
+   "matched": 0
   },
   {
    "name": "Holy Cross Services",
@@ -338,11 +415,39 @@
    "matched": 8
   },
   {
+   "name": "Lifeline Children's Services",
+   "type": "Private",
+   "careers_url": "https://lifelinechild.org/job-listings/",
+   "status": "manual",
+   "matched": 0
+  },
+  {
+   "name": "Listening Ear Crisis Center",
+   "type": "Private",
+   "careers_url": "https://listeningear.com/jobs-and-careers/",
+   "status": "ok",
+   "matched": 1
+  },
+  {
    "name": "Methodist Children's Home Society",
    "type": "Private",
    "careers_url": "https://mchsmi.org/careers/",
    "status": "ok",
    "matched": 5
+  },
+  {
+   "name": "Morning Star Adoption Center",
+   "type": "Private",
+   "careers_url": "https://morningstaradoption.org",
+   "status": "manual",
+   "matched": 0
+  },
+  {
+   "name": "MyPlace (Jackson)",
+   "type": "Private",
+   "careers_url": "https://www.myplacejackson.org",
+   "status": "manual",
+   "matched": 0
   },
   {
    "name": "New Light Child and Family Institute",
@@ -359,11 +464,25 @@
    "matched": 0
   },
   {
+   "name": "Oakland Family Services",
+   "type": "Private",
+   "careers_url": "https://www.oaklandfamilyservices.org/careers",
+   "status": "ok",
+   "matched": 1
+  },
+  {
    "name": "Orchards Children's Services",
    "type": "Private",
    "careers_url": "https://orchards.org/careers/",
    "status": "ok",
    "matched": 1
+  },
+  {
+   "name": "Our House (Mosaic)",
+   "type": "Private",
+   "careers_url": "https://www.ourhousemi.org/careers",
+   "status": "manual",
+   "matched": 0
   },
   {
    "name": "Samaritas",
@@ -377,6 +496,20 @@
    "type": "Private",
    "careers_url": "https://spaulding.org/about/job-openings/",
    "status": "ok",
+   "matched": 0
+  },
+  {
+   "name": "Spectrum Human Services",
+   "type": "Private",
+   "careers_url": "https://www.spectrumhuman.org/join-our-team/",
+   "status": "ok",
+   "matched": 3
+  },
+  {
+   "name": "Staircase Youth Services",
+   "type": "Private",
+   "careers_url": "https://www.staircaseyouthservices.org",
+   "status": "manual",
    "matched": 0
   },
   {
@@ -426,6 +559,13 @@
    "type": "Private",
    "careers_url": "https://www.wmpc.care",
    "status": "manual",
+   "matched": 0
+  },
+  {
+   "name": "Whaley Children's Center",
+   "type": "Private",
+   "careers_url": "https://www.whaleychildren.org/careers/",
+   "status": "ok",
    "matched": 0
   },
   {
@@ -545,7 +685,7 @@
     "Allegan"
    ],
    "city": "Allegan",
-   "posted": "2026-11-17",
+   "posted": "2026-12-08",
    "closes": null,
    "continuous": true,
    "roles": [
@@ -612,7 +752,7 @@
     "Barry"
    ],
    "city": "Hastings",
-   "posted": "2026-11-17",
+   "posted": "2026-12-08",
    "closes": null,
    "continuous": true,
    "roles": [
@@ -716,7 +856,7 @@
     "Saginaw"
    ],
    "city": "Saginaw",
-   "posted": "2026-10-28",
+   "posted": "2026-12-08",
    "closes": null,
    "continuous": true,
    "roles": [
@@ -1806,6 +1946,88 @@
    "url": "https://apply.appone.com/job/6afb40894e123e13f2b9ba64"
   },
   {
+   "title": "Foster Care Case Manager",
+   "agency": "Arbor Circle",
+   "employer_type": "Private",
+   "counties": [
+    "Ottawa"
+   ],
+   "city": "Holland",
+   "posted": "2026-11-12",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f175c0c8-c5e2-4ced-8685-c26636b79225&ccId=19000101_000001&jobId=575779&lang=en_US"
+  },
+  {
+   "title": "Social Service Worker, Adoption - Family Adoption Consultants, Inc Michigan (Macomb) - Full-Time",
+   "agency": "Axess Family Services (formerly Family & Community Services)",
+   "employer_type": "Private",
+   "counties": [
+    "Macomb"
+   ],
+   "city": "Sterling Heights",
+   "posted": "2026-09-18",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Adoption Worker"
+   ],
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4517223"
+  },
+  {
+   "title": "Social Service Worker, Foster Care - Family Adoption Consultants, AFS - Full-Time",
+   "agency": "Axess Family Services (formerly Family & Community Services)",
+   "employer_type": "Private",
+   "counties": [
+    "Macomb"
+   ],
+   "city": "Sterling Heights",
+   "posted": "2026-11-24",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker",
+    "Adoption Worker"
+   ],
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3761377"
+  },
+  {
+   "title": "Social Service Worker, Foster Care - Family Adoption Consultants, Monroe Office - Full-Time",
+   "agency": "Axess Family Services (formerly Family & Community Services)",
+   "employer_type": "Private",
+   "counties": [
+    "Monroe"
+   ],
+   "city": "Monroe",
+   "posted": "2026-12-07",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker",
+    "Adoption Worker"
+   ],
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4715609"
+  },
+  {
+   "title": "Social Service Worker-Foster Care",
+   "agency": "Axess Family Services (formerly Family & Community Services)",
+   "employer_type": "Private",
+   "counties": [
+    "Macomb"
+   ],
+   "city": "Sterling Heights",
+   "posted": "2026-11-24",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4227173"
+  },
+  {
    "title": "Foster Care Adoption Specialist",
    "agency": "Bethany Christian Services",
    "employer_type": "Private",
@@ -2047,6 +2269,22 @@
     "Program Supervisor (Adoption, Foster Care, Licensing)"
    ],
    "url": "https://recruiting2.ultipro.com/BET1001BTHCS/JobBoard/855728a0-f315-46e7-8c3d-e7994a0f4190/OpportunityDetail?opportunityId=a4511ebd-fdc8-48e4-a9a4-f78cde176fd1"
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Catholic Charities Washtenaw County",
+   "employer_type": "Private",
+   "counties": [
+    "Washtenaw"
+   ],
+   "city": "Ann Arbor",
+   "posted": "2026-11-19",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://csswashtenaw.bamboohr.com/careers/259"
   },
   {
    "title": "Adoption Specialist",
@@ -2628,7 +2866,7 @@
    "roles": [
     "Foster Care Worker"
    ],
-   "url": "http://www.ffkids.org/career"
+   "url": "https://www.ffkids.org/career"
   },
   {
    "title": "Foster Care Case Manager",
@@ -2791,6 +3029,22 @@
    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826755c3a6740155cbced31805fb&id=8a7887a8a18473d601a188eee4bc17dd&source=&lang=en"
   },
   {
+   "title": "Foster Care Case Worker",
+   "agency": "Listening Ear Crisis Center",
+   "employer_type": "Private",
+   "counties": [
+    "Isabella"
+   ],
+   "city": "Mount Pleasant",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/821DF60FE095196FF558D485DEFA68D7/jobs/186785"
+  },
+  {
    "title": "Foster Care Case Manager",
    "agency": "Methodist Children's Home Society",
    "employer_type": "Private",
@@ -2870,6 +3124,22 @@
     "Foster Home Licensing/GROW Trainer"
    ],
    "url": "https://secure7.saashr.com/ta/6043457.careers?ShowJob=654810836"
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Oakland Family Services",
+   "employer_type": "Private",
+   "counties": [
+    "Oakland"
+   ],
+   "city": "Pontiac",
+   "posted": "2026-11-03",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=51d88eca-f8a9-423a-a470-da0112f14ca5&ccId=19000101_000001&jobId=575062&lang=en_US"
   },
   {
    "title": "Foster Care & Licensing Social Worker \u2013 Full-Time",
@@ -2952,6 +3222,54 @@
     "Supervised Independent Living Caseworker"
    ],
    "url": "https://samaritas.clearcompany.com/careers/jobs/8892bcfc-c561-7e82-2b36-65aa3e0803da"
+  },
+  {
+   "title": "Case Manager",
+   "agency": "Spectrum Human Services",
+   "employer_type": "Private",
+   "counties": [
+    "Genesee"
+   ],
+   "city": "Fenton",
+   "posted": "2026-12-08",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91bbebc7-f6ad-4656-9849-3d9c8c414c32&ccId=19000101_000001&jobId=525900&lang=en_US"
+  },
+  {
+   "title": "Foster Care Supervisor",
+   "agency": "Spectrum Human Services",
+   "employer_type": "Private",
+   "counties": [
+    "Oakland"
+   ],
+   "city": "Southfield",
+   "posted": "2026-12-08",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Program Supervisor (Adoption, Foster Care, Licensing)"
+   ],
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91bbebc7-f6ad-4656-9849-3d9c8c414c32&ccId=19000101_000001&jobId=524827&lang=en_US"
+  },
+  {
+   "title": "Licensing Specialist - Foster Care",
+   "agency": "Spectrum Human Services",
+   "employer_type": "Private",
+   "counties": [
+    "Genesee"
+   ],
+   "city": "Flint",
+   "posted": "2026-12-08",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Home Licensing/GROW Trainer"
+   ],
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91bbebc7-f6ad-4656-9849-3d9c8c414c32&ccId=19000101_000001&jobId=525866&lang=en_US"
   },
   {
    "title": "Child Welfare Specialist - Foster Care",
@@ -3121,7 +3439,7 @@
     "Kalamazoo"
    ],
    "city": "Kalamazoo",
-   "posted": null,
+   "posted": "2026-09-25",
    "closes": null,
    "continuous": null,
    "roles": [

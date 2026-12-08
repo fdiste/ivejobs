@@ -43,7 +43,8 @@
     "\\bsupports coordinator\\b",
     "\\bsubstance\\b",
     "\\bparenting coach\\b",
-    "\\bvisitation\\b"
+    "\\bvisitation\\b",
+    "\\badministrative\\b"
   ],
   "mdhhs_departments": "Health and Human Services - (Counties|Central Office)",
   "rules": {

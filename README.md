@@ -35,7 +35,7 @@ Setup on a new computer: install Python 3 and Google Chrome, then run `py -m pip
 - **MDHHS:** all county and central-office postings, filtered by civil-service classification and description
   (for example Services Specialist CPS/Foster Care, Centralized Intake, and Services Specialist Assistant on
   Family Team Support). Adult Services, Assistance Payments, and hospital jobs are excluded.
-- **Private agencies:** about 30 Michigan child-placing agencies whose job boards can be read automatically.
+- **Private agencies:** about 40 Michigan child-placing agencies whose job boards can be read automatically.
   Some agencies have no readable job board (they post only on Indeed, or have no careers page). They're listed
   under "Employers checked" on the site with a link to check directly.
 - **Tribal agencies:** the governments of Michigan's 12 federally recognized tribes, matched against the Fellowship's
