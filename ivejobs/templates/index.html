@@ -27,6 +27,13 @@
   .filters .row2 input { width: auto; }
   .filters .row2 label { flex-direction: row; align-items: center; text-transform: none; font-weight: 400; color: var(--text); font-size: .9rem; letter-spacing: 0; }
   .filters button { font: inherit; padding: 6px 12px; border: 1px solid var(--line); background: #fff; border-radius: 6px; cursor: pointer; }
+  .near { grid-column: 1 / -1; display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 12px; }
+  .near label.addr { flex: 1 1 320px; } .near label.radius { flex: 0 0 130px; }
+  .near button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  .near button:disabled { opacity: .6; cursor: default; }
+  .near-status { grid-column: 1 / -1; font-size: .88rem; color: var(--muted); min-height: 1.2em; }
+  .near-status.err { color: #a3261b; }
+  td.dist { white-space: nowrap; font-weight: 600; }
   .summary { margin: 14px 2px 8px; color: var(--muted); font-size: .92rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
   .summary a { color: var(--accent); }
   table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
@@ -81,6 +88,14 @@
     <label>Agency<select id="agency"><option value="">All agencies</option></select></label>
     <label>County<select id="county"><option value="">All counties</option></select></label>
     <label>Eligible position<select id="role"><option value="">All eligible positions</option></select></label>
+    <form class="near" id="nearForm" role="search" aria-label="Search by distance">
+      <label class="addr">Near address<input id="addr" type="text" autocomplete="street-address" placeholder="Street address, city, or ZIP code"></label>
+      <label class="radius">Within<select id="radius"><option value="25">25 miles</option><option value="50">50 miles</option><option value="75" selected>75 miles</option><option value="100">100 miles</option><option value="150">150 miles</option></select></label>
+      <button id="nearBtn" class="primary" type="submit">Find nearby jobs</button>
+      <button id="locBtn" type="button">Use my location</button>
+      <button id="nearClear" type="button" hidden>Clear</button>
+    </form>
+    <div id="nearStatus" class="near-status" aria-live="polite"></div>
     <div class="row2">
       <label><input id="contOnly" type="checkbox"> Continuous postings only</label>
       <label><input id="hideClosed" type="checkbox" checked> Hide postings past their closing date</label>
@@ -94,6 +109,7 @@
     <thead><tr>
       <th data-key="title">Job title</th>
       <th data-key="agency">Employer</th>
+      <th data-key="distance" id="distTh" hidden>Distance</th>
       <th data-key="county">County</th>
       <th data-key="city">City</th>
       <th data-key="posted">Posted</th>
@@ -118,7 +134,9 @@
     <table class="src-table"><thead><tr><th>Employer</th><th>Type</th><th>Status</th><th>Matching postings</th><th>Careers page</th></tr></thead><tbody></tbody></table>
   </details>
 
-  <footer>Data from the State of Michigan NEOGOV job feed and private and tribal agency career sites. Not affiliated with MDHHS or the Michigan Title IV-E Child Welfare Fellowship.</footer>
+  <footer>Address search by <a href="https://nominatim.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap Nominatim</a>
+    (© OpenStreetMap contributors); distances are straight-line from the address to the job's city, or to the county center when no city is listed.<br>
+    Data from the State of Michigan NEOGOV job feed and private and tribal agency career sites. Not affiliated with MDHHS or the Michigan Title IV-E Child Welfare Fellowship.</footer>
 </main>
 
 <script id="data" type="application/json">__DATA__</script>
@@ -141,12 +159,16 @@
   let sortKey = "posted", sortDir = -1, page = 1;
   const sortVal = (j, k) => k === "county" ? j.counties.join(", ") : k === "roles" ? j.roles.join(", ")
     : k === "continuous" ? (j.continuous === true ? 0 : j.continuous === false ? 1 : 2)
+    : k === "distance" ? (j.distance ?? 1e9)
     : k === "closes" ? (j.closes || (j.continuous ? "9999" : "9998")) : (j[k] || "");
 
   function render() {
     const q = $("q").value.trim().toLowerCase(), type = $("type").value, agency = $("agency").value,
           county = $("county").value, role = $("role").value, contOnly = $("contOnly").checked, hideClosed = $("hideClosed").checked;
+    if (origin) jobs.forEach(j => j.distance = j.geo && j.geo.length ? Math.min(...j.geo.map(p => miles(origin, p))) : null);
+    const radius = +$("radius").value;
     const rows = jobs.filter(j =>
+      (!origin || (j.distance !== null && j.distance <= radius)) &&
       (!type || j.employer_type === type) && (!agency || j.agency === agency) &&
       (!county || j.counties.includes(county)) && (!role || j.roles.includes(role)) &&
       (!contOnly || j.continuous === true) && (!hideClosed || !j.closes || j.closes >= today) &&
@@ -161,6 +183,7 @@
     $("jobs").tBodies[0].innerHTML = pageRows.map(j => `<tr>
       <td class="title" data-label="Title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></td>
       <td data-label="Employer">${esc(j.agency)}${j.employer_type === "Private" ? ' <span class="tag Private">Private agency</span>' : j.employer_type === "Tribal" ? ' <span class="tag Tribal">Tribal agency</span>' : ""}</td>
+      ${origin ? `<td data-label="Distance" class="dist">${j.distance < 1 ? "under 1" : Math.round(j.distance)} mi</td>` : ""}
       <td data-label="County">${j.counties.length ? esc(j.counties.join(", ")) : '<span class="muted">Not listed</span>'}</td>
       <td data-label="City">${j.city ? esc(j.city) : '<span class="muted">Not listed</span>'}</td>
       <td data-label="Posted" class="nowrap">${j.posted ? fmtDate(j.posted) : '<span class="muted">Not listed</span>'}</td>
@@ -171,7 +194,9 @@
     $("empty").hidden = rows.length > 0;
     const n = t => rows.filter(j => j.employer_type === t).length;
     const range = rows.length > PAGE_SIZE ? `${start + 1}–${start + pageRows.length} of ` : "";
-    $("count").textContent = `Showing ${range}${rows.length} matching postings out of ${jobs.length} (${n("MDHHS")} MDHHS, ${n("Private")} private agency, ${n("Tribal")} tribal agency)`;
+    $("count").textContent = `Showing ${range}${rows.length} matching postings out of ${jobs.length} (${n("MDHHS")} MDHHS, ${n("Private")} private agency, ${n("Tribal")} tribal agency)`
+      + (origin ? ` within ${radius} miles of ${origin.label}` : "");
+    $("distTh").hidden = !origin;
     renderPager(pages);
     document.querySelectorAll("#jobs th").forEach(th => th.setAttribute("aria-sort", th.dataset.key === sortKey ? (sortDir > 0 ? "ascending" : "descending") : "none"));
   }
@@ -204,8 +229,59 @@
   ["q", "type", "agency", "county", "role", "contOnly", "hideClosed"].forEach(id => $(id).addEventListener("input", () => { page = 1; render(); }));
   $("reset").addEventListener("click", () => {
     ["q", "type", "agency", "county", "role"].forEach(id => $(id).value = "");
-    $("contOnly").checked = false; $("hideClosed").checked = true; page = 1; render();
+    $("contOnly").checked = false; $("hideClosed").checked = true; clearOrigin();
   });
+
+  // ---- Distance search: the student's address is turned into map coordinates in their browser, then each job's
+  // distance is the straight-line distance to the nearest of its locations (city, or county center). ----
+  let origin = null;  // {lat, lon, label}
+  const noGeo = jobs.filter(j => !j.geo || !j.geo.length).length;
+  function miles(a, [lat, lon]) {
+    const r = d => d * Math.PI / 180, dLat = r(lat - a.lat), dLon = r(lon - a.lon);
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(lat)) * Math.sin(dLon / 2) ** 2;
+    return 3958.8 * 2 * Math.asin(Math.sqrt(h));
+  }
+  function status(msg, isErr) { $("nearStatus").textContent = msg; $("nearStatus").classList.toggle("err", !!isErr); }
+  function setOrigin(o) {
+    origin = o; sortKey = "distance"; sortDir = 1; page = 1;
+    $("nearClear").hidden = false;
+    status((o.found ? `Found: ${o.found}. ` : "") + (noGeo ? `${noGeo} posting${noGeo === 1 ? " has" : "s have"} no known location and ${noGeo === 1 ? "isn't" : "aren't"} included in distance results.` : ""));
+    render();
+  }
+  function clearOrigin() {
+    origin = null; $("addr").value = ""; $("nearClear").hidden = true; status("");
+    if (sortKey === "distance") { sortKey = "posted"; sortDir = -1; }
+    page = 1; render();
+  }
+  function busy(b) { $("nearBtn").disabled = $("locBtn").disabled = b; }
+  $("nearForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const q = $("addr").value.trim();
+    if (!q) { status("Enter an address, city, or ZIP code.", true); return; }
+    busy(true); status("Looking up address…");
+    try {
+      const url = "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=us&q=" + encodeURIComponent(q);
+      const res = await (await fetch(url, {headers: {"Accept": "application/json"}})).json();
+      if (!res.length) { status("Couldn't find that address. Try adding the city and state, or just a ZIP code.", true); return; }
+      const a = res[0].address || {};
+      const place = [a.city || a.town || a.village || a.hamlet || a.township || a.county, a.state, a.postcode].filter(Boolean).join(", ");
+      setOrigin({lat: +res[0].lat, lon: +res[0].lon, label: `“${q}”`, found: place});
+    } catch (err) {
+      status("The address lookup isn't responding right now. Try again in a moment, or use your location.", true);
+    } finally { busy(false); }
+  });
+  $("locBtn").addEventListener("click", () => {
+    if (!navigator.geolocation) { status("Your browser can't share its location.", true); return; }
+    busy(true); status("Getting your location…");
+    navigator.geolocation.getCurrentPosition(p => {
+      busy(false); $("addr").value = "";
+      setOrigin({lat: p.coords.latitude, lon: p.coords.longitude, label: "your location"});
+    }, () => { busy(false); status("Couldn't get your location. Check that location access is allowed, or type an address.", true); },
+    {timeout: 15000, maximumAge: 600000});
+  });
+  $("nearClear").addEventListener("click", clearOrigin);
+  $("radius").addEventListener("input", () => { if (origin) { page = 1; render(); } });
+
   render();
 
   const el = DATA.eligible;

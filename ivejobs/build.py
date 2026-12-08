@@ -71,6 +71,17 @@ def add_location(job):
             if county and county not in counties:
                 counties.append(county)
     job["counties"] = counties
+    add_coords(job, cities)
+
+
+def add_coords(job, cities):
+    """Points ([lat, lon]) where the job may be based, for the site's distance search: each city, plus each county's
+    center when there is no city or the posting covers several counties (MDHHS titles name every county served)."""
+    pts = [p for p in (geo.coords_for("city", c, log=log) for c in cities) if p]
+    # County centers when no city could be placed (e.g. "Macomb", a township) or for multi-county MDHHS postings.
+    if not pts or job["employer_type"] == "MDHHS":
+        pts += [geo.coords_for("county", c, log=log) for c in job["counties"]]
+    job["geo"] = [p for i, p in enumerate(pts) if p and p not in pts[:i]]
 
 
 def main(argv=None):
@@ -128,11 +139,12 @@ def main(argv=None):
         add_location(j)
         kept.append(j)
     geo.save_cache()
+    geo.save_coords()
     for s in sources:
         ids = {j["id"] for j in s.pop("_jobs")}
         s["matched"] = sum(1 for j in kept if j["id"] in ids)
 
-    fields = ["title", "agency", "employer_type", "counties", "city", "posted", "closes", "continuous", "roles", "url"]
+    fields = ["title", "agency", "employer_type", "counties", "city", "posted", "closes", "continuous", "roles", "url", "geo"]
     out_jobs = [{k: j.get(k) for k in fields} for j in kept]
     type_order = {"MDHHS": 0, "Private": 1, "Tribal": 2}
     out_jobs.sort(key=lambda j: (type_order.get(j["employer_type"], 9), j["agency"], j["title"]))

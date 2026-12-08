@@ -25,6 +25,8 @@ Each update:
 3. Downloads postings from each private and tribal agency in `config/agencies.json`.
 4. Keeps only postings that match an eligible position (rules in `config/match_rules.json`).
 5. Works out the county from the posting title or city (city lookups are cached in `data/city_county.json`).
+   It also looks up map coordinates for each city, or the county center when no city is listed (cached in
+   `data/place_coords.json`), for the site's distance search.
 6. Writes `docs/index.html` (the site), `docs/jobs.csv`, and `docs/jobs.json`.
 7. `update.bat` only: commits the changes and pushes them to GitHub.
 
@@ -45,6 +47,14 @@ Setup on a new computer: install Python 3 and Google Chrome, then run `py -m pip
   "licensing" jobs are often gaming licensing, so licensing jobs only match when the description mentions foster
   homes. Some tribal boards also list casino jobs; those are filtered out like any other non-matching posting.
   The Sault Ste. Marie Tribe's online board covers only its casinos, so it is listed with a link to check directly.
+
+## Searching by distance
+
+Students can type an address, city, or ZIP code (or use their device's location) and see only postings within a
+chosen distance (75 miles by default), sorted nearest first. The address is looked up in the student's browser with
+OpenStreetMap's free Nominatim service. Distances are straight-line, measured to the posting's city, or to the
+county center when the posting lists no city. Postings with no known location are left out of distance results,
+and the page says how many.
 
 ## Data limitations
 

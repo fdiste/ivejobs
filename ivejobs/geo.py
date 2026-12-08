@@ -120,6 +120,69 @@ def county_for_city(city, log=print):
     return county
 
 
+COORDS_FILE = DATA_DIR / "place_coords.json"
+_coords = None
+
+
+def _load_coords():
+    global _coords
+    if _coords is None:
+        _coords = json.loads(COORDS_FILE.read_text(encoding="utf-8")) if COORDS_FILE.exists() else {}
+    return _coords
+
+
+def save_coords():
+    if _coords is not None:
+        COORDS_FILE.write_text(json.dumps(dict(sorted(_coords.items())), indent=1), encoding="utf-8")
+
+
+def _nominatim(params, log=print):
+    """One Nominatim search, respecting its 1 request/second limit. Returns the first result or None."""
+    global _last_call
+    wait = 1.1 - (time.time() - _last_call)
+    if wait > 0:
+        time.sleep(wait)
+    _last_call = time.time()
+    for attempt in range(3):  # the free service is sometimes briefly overloaded
+        try:
+            r = requests.get(
+                "https://nominatim.openstreetmap.org/search",
+                params={**params, "country": "USA", "format": "json", "addressdetails": 1, "limit": 1},
+                headers={"User-Agent": "michigan-title-iv-e-jobs/1.0 (job board builder)"},
+                timeout=20,
+            )
+            r.raise_for_status()
+            res = r.json()
+            return res[0] if res else None
+        except (requests.RequestException, ValueError):
+            if attempt == 2:
+                raise
+            time.sleep(5 * (attempt + 1))
+            _last_call = time.time()
+
+
+def coords_for(kind, name, log=print):
+    """[lat, lon] of a Michigan city (kind "city") or county (kind "county"), cached in data/place_coords.json.
+    Returns None if the place can't be found in Michigan."""
+    if not name:
+        return None
+    key = f"{kind}:{re.sub(r'\s+', ' ', name).strip().lower()}"
+    cache = _load_coords()
+    if key in cache:
+        return cache[key]
+    params = {"city": name} if kind == "city" else {"county": f"{name} County"}
+    try:
+        hit = _nominatim({**params, "state": "Michigan"}, log=log)
+    except Exception as e:  # noqa: BLE001
+        log(f"  coordinates lookup failed for {kind} {name!r}: {e}")
+        return None  # don't cache failures
+    pt = None
+    if hit and (hit.get("address") or {}).get("state") == "Michigan":
+        pt = [round(float(hit["lat"]), 4), round(float(hit["lon"]), 4)]
+    cache[key] = pt
+    return pt
+
+
 def split_location(raw):
     """Split a raw location like 'Grand Rapids, MI 49503' into (city, state)."""
     if not raw:

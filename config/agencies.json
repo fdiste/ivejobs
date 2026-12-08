@@ -33,7 +33,7 @@
     {"name": "Child & Family Services of Northwestern Michigan", "careers_url": "https://www.cfsnwmi.org/careers", "ats": "ukg_ready",
      "ats_ids": {"host": "secure.entertimeonline.com", "company": "ChildFamily", "ein_id": "34326659"}},
     {"name": "Child & Family Services of the Upper Peninsula", "careers_url": "https://cfsup.org/employment-opportunities/", "ats": "manual"},
-    {"name": "Child and Family Charities (Lansing)", "careers_url": "https://childandfamily.org/careers/", "ats": "html",
+    {"name": "Child and Family Charities (Lansing)", "city": "Lansing", "careers_url": "https://childandfamily.org/careers/", "ats": "html",
      "html": {"url": "https://childandfamily.org/careers/", "item": ".eael-accordion-list", "title": ".eael-accordion-tab-title", "skip": "example job"}},
     {"name": "Christ Child House", "careers_url": "https://christchildhouse.applicantpool.com/jobs/", "ats": "applicantpro",
      "ats_ids": {"subdomain": "christchildhouse", "domain": "applicantpool.com", "domain_id": 3043}},

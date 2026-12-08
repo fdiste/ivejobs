@@ -1,0 +1,659 @@
+{
+ "city:adrian": [
+  41.8975,
+  -84.0373
+ ],
+ "city:allegan": [
+  42.5284,
+  -85.8516
+ ],
+ "city:alpena": [
+  45.0617,
+  -83.4328
+ ],
+ "city:ann arbor": [
+  42.2814,
+  -83.7485
+ ],
+ "city:baldwin": [
+  43.9011,
+  -85.8517
+ ],
+ "city:battle creek": [
+  42.3193,
+  -85.1824
+ ],
+ "city:bellaire": [
+  44.9754,
+  -85.21
+ ],
+ "city:belleville": [
+  42.2048,
+  -83.4852
+ ],
+ "city:benton harbor": [
+  42.1167,
+  -86.4542
+ ],
+ "city:bessemer": [
+  46.4813,
+  -90.053
+ ],
+ "city:big rapids": [
+  43.6981,
+  -85.4837
+ ],
+ "city:bingham farms": [
+  42.5159,
+  -83.2733
+ ],
+ "city:cadillac": [
+  44.252,
+  -85.4012
+ ],
+ "city:caledonia": [
+  42.7891,
+  -85.5163
+ ],
+ "city:caro": [
+  43.4911,
+  -83.3969
+ ],
+ "city:cassopolis": [
+  41.9117,
+  -86.01
+ ],
+ "city:centreville": [
+  41.9234,
+  -85.5287
+ ],
+ "city:charlotte": [
+  42.5637,
+  -84.8356
+ ],
+ "city:cheboygan": [
+  45.647,
+  -84.4745
+ ],
+ "city:clinton township": [
+  42.587,
+  -82.92
+ ],
+ "city:coldwater": [
+  41.9411,
+  -85.0031
+ ],
+ "city:dearborn": [
+  42.3223,
+  -83.1763
+ ],
+ "city:dearborn heights": [
+  42.337,
+  -83.2733
+ ],
+ "city:detroit": [
+  42.3316,
+  -83.0466
+ ],
+ "city:dewitt": [
+  42.8425,
+  -84.5698
+ ],
+ "city:east lansing": [
+  42.732,
+  -84.4722
+ ],
+ "city:east tawas": [
+  44.2795,
+  -83.4903
+ ],
+ "city:escanaba": [
+  45.7456,
+  -87.0647
+ ],
+ "city:essexville": [
+  43.6153,
+  -83.8419
+ ],
+ "city:fenton": [
+  42.7978,
+  -83.7049
+ ],
+ "city:flint": [
+  43.0162,
+  -83.69
+ ],
+ "city:gaylord": [
+  45.0275,
+  -84.6748
+ ],
+ "city:grand rapids": [
+  42.9632,
+  -85.6679
+ ],
+ "city:harrison": [
+  44.0192,
+  -84.7998
+ ],
+ "city:hart": [
+  43.6983,
+  -86.364
+ ],
+ "city:hartford": [
+  42.2067,
+  -86.1667
+ ],
+ "city:hastings": [
+  42.6485,
+  -85.2895
+ ],
+ "city:hersey": [
+  43.8486,
+  -85.4445
+ ],
+ "city:holland": [
+  42.7876,
+  -86.1091
+ ],
+ "city:houghton": [
+  47.1219,
+  -88.569
+ ],
+ "city:howell": [
+  42.6073,
+  -83.9294
+ ],
+ "city:hudsonville": [
+  42.8709,
+  -85.8652
+ ],
+ "city:inkster": [
+  42.2942,
+  -83.3099
+ ],
+ "city:iron mountain": [
+  45.8202,
+  -88.066
+ ],
+ "city:jackson": [
+  42.2465,
+  -84.4017
+ ],
+ "city:kalamazoo": [
+  42.2917,
+  -85.5872
+ ],
+ "city:kentwood": [
+  42.8695,
+  -85.6447
+ ],
+ "city:lansing": [
+  42.7338,
+  -84.5546
+ ],
+ "city:lapeer": [
+  43.0514,
+  -83.3188
+ ],
+ "city:livonia": [
+  42.3684,
+  -83.3527
+ ],
+ "city:lowell": [
+  42.9336,
+  -85.3419
+ ],
+ "city:ludington": [
+  43.9555,
+  -86.4477
+ ],
+ "city:macomb": null,
+ "city:manistee": [
+  44.2477,
+  -86.3237
+ ],
+ "city:manistique": [
+  45.9578,
+  -86.2464
+ ],
+ "city:marquette": [
+  46.5435,
+  -87.3964
+ ],
+ "city:midland": [
+  43.6156,
+  -84.2472
+ ],
+ "city:monroe": [
+  41.9145,
+  -83.3968
+ ],
+ "city:mount pleasant": [
+  43.5976,
+  -84.7668
+ ],
+ "city:mt pleasant": [
+  43.5976,
+  -84.7668
+ ],
+ "city:munising": [
+  46.41,
+  -86.6495
+ ],
+ "city:muskegon": [
+  43.2342,
+  -86.2484
+ ],
+ "city:muskegon heights": [
+  43.2011,
+  -86.2389
+ ],
+ "city:owosso": [
+  42.9976,
+  -84.1721
+ ],
+ "city:paw paw": [
+  42.2178,
+  -85.8911
+ ],
+ "city:petoskey": [
+  45.3733,
+  -84.9553
+ ],
+ "city:pontiac": [
+  42.6389,
+  -83.291
+ ],
+ "city:port huron": [
+  42.9761,
+  -82.4334
+ ],
+ "city:portage": [
+  42.2012,
+  -85.58
+ ],
+ "city:redford": [
+  42.3834,
+  -83.2966
+ ],
+ "city:rockford": [
+  43.1197,
+  -85.5596
+ ],
+ "city:rogers city": [
+  45.4214,
+  -83.8182
+ ],
+ "city:royal oak": [
+  42.4895,
+  -83.1446
+ ],
+ "city:saginaw": [
+  43.42,
+  -83.949
+ ],
+ "city:sault ste. marie": [
+  46.4977,
+  -84.3477
+ ],
+ "city:southfield": [
+  42.4734,
+  -83.2219
+ ],
+ "city:standish": [
+  43.9831,
+  -83.9589
+ ],
+ "city:sterling heights": [
+  42.5803,
+  -83.0302
+ ],
+ "city:taylor": [
+  42.2409,
+  -83.2697
+ ],
+ "city:traverse city": [
+  44.7606,
+  -85.6166
+ ],
+ "city:warren": [
+  42.4933,
+  -83.0063
+ ],
+ "city:waterford": [
+  42.7023,
+  -83.4027
+ ],
+ "city:white cloud": [
+  43.5503,
+  -85.772
+ ],
+ "city:ypsilanti": [
+  42.2411,
+  -83.6118
+ ],
+ "county:alcona": [
+  44.6766,
+  -83.5908
+ ],
+ "county:alger": [
+  46.4048,
+  -86.5281
+ ],
+ "county:allegan": [
+  42.5867,
+  -85.8861
+ ],
+ "county:alpena": [
+  45.0176,
+  -83.667
+ ],
+ "county:antrim": [
+  44.9947,
+  -85.1133
+ ],
+ "county:arenac": [
+  44.0608,
+  -83.8719
+ ],
+ "county:baraga": [
+  46.6354,
+  -88.3876
+ ],
+ "county:barry": [
+  42.5911,
+  -85.3242
+ ],
+ "county:bay": [
+  43.6958,
+  -83.9403
+ ],
+ "county:benzie": [
+  44.6409,
+  -85.9928
+ ],
+ "county:berrien": [
+  41.9839,
+  -86.3986
+ ],
+ "county:branch": [
+  41.9168,
+  -85.0649
+ ],
+ "county:calhoun": [
+  42.2461,
+  -85.0229
+ ],
+ "county:cass": [
+  41.909,
+  -85.997
+ ],
+ "county:charlevoix": [
+  45.2021,
+  -84.9676
+ ],
+ "county:cheboygan": [
+  45.4417,
+  -84.4768
+ ],
+ "county:chippewa": [
+  46.3111,
+  -84.6429
+ ],
+ "county:clare": [
+  43.9689,
+  -84.8505
+ ],
+ "county:clinton": [
+  42.9435,
+  -84.6125
+ ],
+ "county:crawford": [
+  44.6769,
+  -84.6237
+ ],
+ "county:delta": [
+  46.0237,
+  -86.895
+ ],
+ "county:dickinson": [
+  45.9875,
+  -87.8865
+ ],
+ "county:eaton": [
+  42.5936,
+  -84.8444
+ ],
+ "county:emmet": [
+  45.5064,
+  -84.8568
+ ],
+ "county:genesee": [
+  43.022,
+  -83.7274
+ ],
+ "county:gladwin": [
+  43.9748,
+  -84.3873
+ ],
+ "county:gogebic": [
+  46.4034,
+  -89.6627
+ ],
+ "county:grand traverse": [
+  44.7162,
+  -85.5522
+ ],
+ "county:gratiot": [
+  43.2903,
+  -84.6098
+ ],
+ "county:hillsdale": [
+  41.8779,
+  -84.5984
+ ],
+ "county:houghton": [
+  46.8591,
+  -88.7775
+ ],
+ "county:huron": [
+  43.8386,
+  -83.0222
+ ],
+ "county:ingham": [
+  42.5861,
+  -84.3801
+ ],
+ "county:ionia": [
+  42.947,
+  -85.0714
+ ],
+ "county:iosco": [
+  44.3502,
+  -83.6582
+ ],
+ "county:iron": [
+  46.2179,
+  -88.5463
+ ],
+ "county:isabella": [
+  43.6307,
+  -84.8469
+ ],
+ "county:jackson": [
+  42.2416,
+  -84.4256
+ ],
+ "county:kalamazoo": [
+  42.2495,
+  -85.5373
+ ],
+ "county:kalkaska": [
+  44.6781,
+  -85.1003
+ ],
+ "county:kent": [
+  43.0024,
+  -85.5503
+ ],
+ "county:keweenaw": [
+  47.3876,
+  -88.0742
+ ],
+ "county:lake": [
+  43.97,
+  -85.7885
+ ],
+ "county:lapeer": [
+  43.0905,
+  -83.2334
+ ],
+ "county:leelanau": [
+  44.8879,
+  -85.812
+ ],
+ "county:lenawee": [
+  41.8735,
+  -84.0624
+ ],
+ "county:livingston": [
+  42.5925,
+  -83.9148
+ ],
+ "county:luce": [
+  46.4824,
+  -85.5556
+ ],
+ "county:mackinac": [
+  46.0852,
+  -85.0337
+ ],
+ "county:macomb": [
+  42.6741,
+  -82.9029
+ ],
+ "county:manistee": [
+  44.3308,
+  -86.0262
+ ],
+ "county:marquette": [
+  46.4482,
+  -87.6306
+ ],
+ "county:mason": [
+  43.9779,
+  -86.2463
+ ],
+ "county:mecosta": [
+  43.6376,
+  -85.3168
+ ],
+ "county:menominee": [
+  45.5786,
+  -87.5622
+ ],
+ "county:midland": [
+  43.6345,
+  -84.3841
+ ],
+ "county:missaukee": [
+  44.337,
+  -85.1071
+ ],
+ "county:monroe": [
+  41.9153,
+  -83.5136
+ ],
+ "county:montcalm": [
+  43.3055,
+  -85.1122
+ ],
+ "county:montmorency": [
+  45.0192,
+  -84.1323
+ ],
+ "county:muskegon": [
+  43.2485,
+  -86.1294
+ ],
+ "county:newaygo": [
+  43.5121,
+  -85.7945
+ ],
+ "county:oakland": [
+  42.6619,
+  -83.3804
+ ],
+ "county:oceana": [
+  43.62,
+  -86.2771
+ ],
+ "county:ontonagon": [
+  46.6472,
+  -89.3294
+ ],
+ "county:osceola": [
+  43.9655,
+  -85.3311
+ ],
+ "county:oscoda": [
+  44.6789,
+  -84.1468
+ ],
+ "county:otsego": [
+  45.0244,
+  -84.6137
+ ],
+ "county:ottawa": [
+  42.9547,
+  -85.9828
+ ],
+ "county:presque isle": [
+  45.3375,
+  -83.9568
+ ],
+ "county:saginaw": [
+  43.3327,
+  -84.0468
+ ],
+ "county:sanilac": [
+  43.4151,
+  -82.8235
+ ],
+ "county:schoolcraft": [
+  46.1903,
+  -86.1834
+ ],
+ "county:shiawassee": [
+  42.9429,
+  -84.1458
+ ],
+ "county:st. clair": [
+  42.9427,
+  -82.6284
+ ],
+ "county:st. joseph": [
+  41.9032,
+  -85.5357
+ ],
+ "county:tuscola": [
+  43.4777,
+  -83.3951
+ ],
+ "county:van buren": [
+  42.2711,
+  -86.014
+ ],
+ "county:washtenaw": [
+  42.2582,
+  -83.8441
+ ],
+ "county:wayne": [
+  42.2682,
+  -83.2844
+ ],
+ "county:wexford": [
+  44.3353,
+  -85.5741
+ ]
+}
