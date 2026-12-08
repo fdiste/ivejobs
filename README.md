@@ -51,7 +51,7 @@ Setup on a new computer: install Python 3 and Google Chrome, then run `py -m pip
 ## Searching by distance
 
 Students can type an address, city, or ZIP code (or use their device's location) and see only postings within a
-chosen distance (75 miles by default), sorted nearest first. The address is looked up in the student's browser with
+chosen distance (25, 50, or 75 miles; 75 by default), sorted nearest first. The address is looked up in the student's browser with
 OpenStreetMap's free Nominatim service. Distances are straight-line, measured to the posting's city, or to the
 county center when the posting lists no city. Postings with no known location are left out of distance results,
 and the page says how many.
