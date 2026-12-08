@@ -59,7 +59,8 @@ and the page says how many.
 ## Openings by county
 
 The site's second tab, **Openings by county**, shows a map of Michigan with each county shaded by its number of open
-postings, plus a table of every county with MDHHS, private and tribal counts. Clicking a county shows its postings.
+postings, a list of the counties with the most openings, and counts by employer type when you point to a county.
+Clicking a county shows its postings.
 A posting that serves several counties counts in each one, and postings past their closing date aren't counted.
 The county outlines come from the US Census Bureau and are saved in `data/mi_county_paths.json`
 (made once with `tools/make_county_map.py`; there's no need to run it again).

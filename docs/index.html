@@ -68,13 +68,7 @@
   .tabs button[aria-selected="true"] { background: var(--card); border-color: var(--line); color: var(--text); }
   .county-tools { display: flex; gap: 18px; align-items: flex-end; flex-wrap: wrap; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
   .county-tools label { display: flex; flex-direction: column; font-size: .78rem; font-weight: 600; color: var(--muted); gap: 4px; text-transform: uppercase; letter-spacing: .03em; }
-  .county-tools label.check { flex-direction: row; align-items: center; text-transform: none; font-weight: 400; color: var(--text); font-size: .9rem; letter-spacing: 0; }
   .county-tools select { font: inherit; padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--text); min-width: 170px; }
-  #countyTable td.num, #countyTable th.num { text-align: right; font-variant-numeric: tabular-nums; }
-  #countyTable td.barcell { width: 38%; min-width: 140px; }
-  .bar { height: 12px; background: var(--accent); border-radius: 0 4px 4px 0; min-width: 2px; }
-  #countyTable tr.zero td { color: var(--muted); }
-  #countyTable td a { color: var(--accent); font-weight: 600; text-decoration: none; } #countyTable td a:hover { text-decoration: underline; }
   .map-card { display: grid; grid-template-columns: minmax(0, 560px) minmax(220px, 1fr); gap: 20px; align-items: start;
     background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; margin: 12px 0 4px; position: relative; }
   .map-card svg { width: 100%; height: auto; display: block; }
@@ -91,13 +85,6 @@
   .map-tip b { display: block; font-size: .9rem; }
   @media (max-width: 900px) {
     .map-card { grid-template-columns: 1fr; }
-    /* Keep the county list a compact table on phones (the job list turns into cards). */
-    #countyTable { display: table; font-size: .88rem; } #countyTable thead { display: table-header-group; }
-    #countyTable tbody { display: table-row-group; } #countyTable tr { display: table-row; padding: 0; }
-    #countyTable th, #countyTable td { display: table-cell; padding: 6px 6px; border-bottom: 1px solid var(--line); }
-    #countyTable th { white-space: normal; font-size: .7rem; }
-    #countyTable td[data-label]::before { content: none; }
-    #countyTable .barcell { display: none; }
   }
   footer { color: var(--muted); font-size: .82rem; text-align: center; margin-top: 26px; }
   @media (max-width: 900px) {
@@ -170,33 +157,20 @@
   <div id="panel-county" role="tabpanel" aria-labelledby="tab-county" hidden>
     <section class="county-tools" aria-label="County view options">
       <label>Employer type<select id="cType"><option value="">All</option><option>MDHHS</option><option>Private</option><option>Tribal</option></select></label>
-      <label class="check"><input id="cZero" type="checkbox" checked> Show counties with no openings</label>
     </section>
     <div class="map-card">
-      <svg id="miMap" role="img" aria-labelledby="mapTitle"><title id="mapTitle">Map of Michigan counties shaded by number of open postings</title></svg>
+      <svg id="miMap" role="img" aria-label="Map of Michigan counties shaded by number of open postings"></svg>
       <div class="map-side">
         <h2>Open postings by county</h2>
         <p id="cCountMap"></p>
         <div class="legend" id="mapLegend" aria-label="Map key"></div>
-        <p>Point to a county for its counts; click or tap a shaded county to see its postings. The table below lists every county.</p>
+        <p>Point to a county for its counts; click or tap a shaded county to see its postings.</p>
         <h2>Most openings</h2>
         <ol class="top-list" id="topList"></ol>
+        <p class="muted" id="cNote" style="margin-top:12px"></p>
       </div>
       <div id="mapTip" class="map-tip" hidden></div>
     </div>
-    <div class="summary"><span id="cCount"></span></div>
-    <table id="countyTable">
-      <thead><tr>
-        <th data-key="county">County</th>
-        <th data-key="total" class="num">Openings</th>
-        <th data-key="total" class="barcell" aria-hidden="true"></th>
-        <th data-key="MDHHS" class="num">MDHHS</th>
-        <th data-key="Private" class="num">Private agency</th>
-        <th data-key="Tribal" class="num">Tribal agency</th>
-      </tr></thead>
-      <tbody></tbody>
-    </table>
-    <p class="muted" id="cNote"></p>
   </div>
 
   <details id="eligible">
@@ -419,9 +393,8 @@
     svg.addEventListener("click", e => { const p = e.target.closest("path.cty.has"); if (p) goToCounty(p.dataset.county); });
     svg.addEventListener("keydown", e => { const p = e.target.closest("path.cty.has"); if (p && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); goToCounty(p.dataset.county); } });
   }
-  let cSortKey = "total", cSortDir = -1;
   function renderCounties() {
-    const type = $("cType").value, showZero = $("cZero").checked;
+    const type = $("cType").value;
     const open = jobs.filter(j => (!j.closes || j.closes >= today) && (!type || j.employer_type === type));
     const counts = Object.fromEntries(ALL_COUNTIES.map(c => [c, {county: c, total: 0, MDHHS: 0, Private: 0, Tribal: 0}]));
     open.forEach(j => j.counties.forEach(c => { const r = counts[c] || (counts[c] = {county: c, total: 0, MDHHS: 0, Private: 0, Tribal: 0}); r.total++; r[j.employer_type]++; }));
@@ -435,38 +408,14 @@
     });
     $("topList").innerHTML = Object.values(counts).filter(r => r.total).sort((a, b) => b.total - a.total || a.county.localeCompare(b.county))
       .slice(0, 5).map(r => `<li>${esc(r.county)}: ${r.total}</li>`).join("");
-    let rows = Object.values(counts).filter(r => showZero || r.total);
-    rows.sort((a, b) => cSortKey === "county" ? a.county.localeCompare(b.county) * cSortDir
-      : (a[cSortKey] - b[cSortKey]) * cSortDir || a.county.localeCompare(b.county));
-    const max = Math.max(1, ...rows.map(r => r.total));
-    const cell = n => n ? n : '<span class="muted">0</span>';
-    $("countyTable").tBodies[0].innerHTML = rows.map(r => `<tr class="${r.total ? "" : "zero"}">
-      <td data-label="County">${r.total ? `<a href="#" data-county="${esc(r.county)}" title="Show ${esc(r.county)} County postings">${esc(r.county)}</a>` : esc(r.county)}</td>
-      <td data-label="Openings" class="num"><strong>${r.total}</strong></td>
-      <td class="barcell" aria-hidden="true">${r.total ? `<div class="bar" style="width:${(r.total / max * 100).toFixed(1)}%" title="${esc(r.county)}: ${r.total} opening${r.total === 1 ? "" : "s"}"></div>` : ""}</td>
-      <td data-label="MDHHS" class="num">${cell(r.MDHHS)}</td>
-      <td data-label="Private agency" class="num">${cell(r.Private)}</td>
-      <td data-label="Tribal agency" class="num">${cell(r.Tribal)}</td></tr>`).join("");
     const withJobs = Object.values(counts).filter(r => r.total).length;
     const noCounty = open.filter(j => !j.counties.length).length;
-    $("cCount").textContent = `${open.length} open posting${open.length === 1 ? "" : "s"}${type ? ` (${type === "MDHHS" ? "MDHHS" : type.toLowerCase() + " agency"})` : ""} in ${withJobs} of ${ALL_COUNTIES.length} counties`;
-    $("cCountMap").textContent = $("cCount").textContent + ".";
+    $("cCountMap").textContent = `${open.length} open posting${open.length === 1 ? "" : "s"}${type ? ` (${type === "MDHHS" ? "MDHHS" : type.toLowerCase() + " agency"})` : ""} in ${withJobs} of ${ALL_COUNTIES.length} counties.`;
     $("cNote").textContent = "Postings that serve more than one county are counted in each county they serve."
       + (noCounty ? ` ${noCounty} posting${noCounty === 1 ? " doesn't" : "s don't"} list a county and ${noCounty === 1 ? "isn't" : "aren't"} counted.` : "")
       + " Postings past their closing date are not counted.";
-    document.querySelectorAll("#countyTable th[data-key]").forEach(th => th.setAttribute("aria-sort", th.dataset.key === cSortKey && th.textContent ? (cSortDir > 0 ? "ascending" : "descending") : "none"));
   }
-  document.querySelectorAll("#countyTable th[data-key]").forEach(th => th.addEventListener("click", () => {
-    if (cSortKey === th.dataset.key) cSortDir = -cSortDir; else { cSortKey = th.dataset.key; cSortDir = th.dataset.key === "county" ? 1 : -1; }
-    renderCounties();
-  }));
-  ["cType", "cZero"].forEach(id => $(id).addEventListener("input", renderCounties));
-  $("countyTable").addEventListener("click", e => {
-    const a = e.target.closest("a[data-county]");
-    if (!a) return;
-    e.preventDefault();
-    goToCounty(a.dataset.county);
-  });
+  $("cType").addEventListener("input", renderCounties);
 
   function showTab(name) {
     ["jobs", "county"].forEach(t => {
