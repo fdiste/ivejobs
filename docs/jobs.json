@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:27:46+00:00",
+ "generated_at": "2026-12-10T01:35:33+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -132,7 +132,7 @@
    "type": "MDHHS",
    "status": "ok",
    "careers_url": "https://www.governmentjobs.com/careers/michigan/mdhhs",
-   "matched": 74
+   "matched": 76
   },
   {
    "name": "Adoption and Foster Care Specialists",
@@ -223,7 +223,7 @@
    "type": "Private",
    "careers_url": "https://ccwestmi.org/careers/",
    "status": "ok",
-   "matched": 1
+   "matched": 10
   },
   {
    "name": "Catholic Human Services",
@@ -293,7 +293,7 @@
    "type": "Private",
    "careers_url": "https://www.enniscenter.org/employment",
    "status": "ok",
-   "matched": 15
+   "matched": 16
   },
   {
    "name": "Families Through Adoption",
@@ -551,9 +551,8 @@
    "name": "Wellspring Lutheran Services",
    "type": "Private",
    "careers_url": "https://wellspringlutheran.com/careers",
-   "status": "error",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellspringlutheran.wd503.myworkdayjobs.com/wday/cxs/wellspringlutheran/Wellspring_Careers/jobs",
-   "matched": 0
+   "status": "ok",
+   "matched": 6
   },
   {
    "name": "West Michigan Partnership for Children",
@@ -566,7 +565,8 @@
    "name": "Whaley Children's Center",
    "type": "Private",
    "careers_url": "https://www.whaleychildren.org/careers/",
-   "status": "ok",
+   "status": "error",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.whaleychildren.org', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.whaleychildren.org', port=443) at 0x77c30dbce710>, 'Connection to www.whaleychildren.org timed out. (connect timeout=45)'))",
    "matched": 0
   },
   {
@@ -608,7 +608,8 @@
    "name": "Lac Vieux Desert Band of Lake Superior Chippewa Indians",
    "type": "Tribal",
    "careers_url": "https://lvd-nsn.gov/Content/Careers.cfm",
-   "status": "ok",
+   "status": "error",
+   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://lvd-nsn.gov/Content/Careers.cfm",
    "matched": 0
   },
   {
@@ -1274,6 +1275,32 @@
     [
      45.2021,
      -84.9676
+    ]
+   ]
+  },
+  {
+   "title": "FTS/Services Specialist Assistant 8-E10 - Washtenaw County",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Washtenaw"
+   ],
+   "city": "Ypsilanti",
+   "posted": "2026-12-09",
+   "closes": "2026-12-16",
+   "continuous": false,
+   "roles": [
+    "Services Specialist Assistant 8-10 (Family Teams Support)"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5574488-0",
+   "geo": [
+    [
+     42.2411,
+     -83.6118
+    ],
+    [
+     42.2582,
+     -83.8441
     ]
    ]
   },
@@ -2352,6 +2379,32 @@
    ]
   },
   {
+   "title": "Services Specialist Assistant 8-E10 (Family Team Support) - Kalamazoo County",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Kalamazoo"
+   ],
+   "city": "Kalamazoo",
+   "posted": "2026-12-09",
+   "closes": "2026-12-16",
+   "continuous": false,
+   "roles": [
+    "Services Specialist Assistant 8-10 (Family Teams Support)"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5240955-0",
+   "geo": [
+    [
+     42.2917,
+     -85.5872
+    ],
+    [
+     42.2495,
+     -85.5373
+    ]
+   ]
+  },
+  {
    "title": "Services Specialist Assistant 8-E10 (Family Team Support) - St. Joseph",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
@@ -3302,6 +3355,204 @@
    ]
   },
   {
+   "title": "Foster Care Specialist",
+   "agency": "Catholic Charities West Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Muskegon"
+   ],
+   "city": "Muskegon",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://careers-ccwestmi.icims.com/jobs/1698/foster-care-specialist/job",
+   "geo": [
+    [
+     43.2342,
+     -86.2484
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Specialist",
+   "agency": "Catholic Charities West Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Kent"
+   ],
+   "city": "Grand Rapids",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://careers-ccwestmi.icims.com/jobs/1689/foster-care-specialist/job",
+   "geo": [
+    [
+     42.9632,
+     -85.6679
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Specialist",
+   "agency": "Catholic Charities West Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Kent"
+   ],
+   "city": "Grand Rapids",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://careers-ccwestmi.icims.com/jobs/1688/foster-care-specialist/job",
+   "geo": [
+    [
+     42.9632,
+     -85.6679
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Specialist",
+   "agency": "Catholic Charities West Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Berrien"
+   ],
+   "city": "Benton Harbor",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://careers-ccwestmi.icims.com/jobs/1685/foster-care-specialist/job",
+   "geo": [
+    [
+     42.1167,
+     -86.4542
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Specialist",
+   "agency": "Catholic Charities West Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Kent"
+   ],
+   "city": "Grand Rapids",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://careers-ccwestmi.icims.com/jobs/1668/foster-care-specialist/job",
+   "geo": [
+    [
+     42.9632,
+     -85.6679
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Specialist",
+   "agency": "Catholic Charities West Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Berrien"
+   ],
+   "city": "Benton Harbor",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://careers-ccwestmi.icims.com/jobs/1648/foster-care-specialist/job",
+   "geo": [
+    [
+     42.1167,
+     -86.4542
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Supervisor",
+   "agency": "Catholic Charities West Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Kent"
+   ],
+   "city": "Grand Rapids",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Program Supervisor (Adoption, Foster Care, Licensing)"
+   ],
+   "url": "https://careers-ccwestmi.icims.com/jobs/1834/foster-care-supervisor/job",
+   "geo": [
+    [
+     42.9632,
+     -85.6679
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Team Lead",
+   "agency": "Catholic Charities West Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Kent"
+   ],
+   "city": "Grand Rapids",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Program Supervisor (Adoption, Foster Care, Licensing)"
+   ],
+   "url": "https://careers-ccwestmi.icims.com/jobs/1695/foster-care-team-lead/job",
+   "geo": [
+    [
+     42.9632,
+     -85.6679
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Team Lead",
+   "agency": "Catholic Charities West Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Berrien"
+   ],
+   "city": "Benton Harbor",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Program Supervisor (Adoption, Foster Care, Licensing)"
+   ],
+   "url": "https://careers-ccwestmi.icims.com/jobs/1580/foster-care-team-lead/job",
+   "geo": [
+    [
+     42.1167,
+     -86.4542
+    ]
+   ]
+  },
+  {
    "title": "Foster Care Case Manager",
    "agency": "Catholic Charities of Ingham, Eaton & Clinton (St. Vincent)",
    "employer_type": "Private",
@@ -3434,7 +3685,7 @@
     "Kent"
    ],
    "city": "Grand Rapids",
-   "posted": "2026-12-07",
+   "posted": "2026-12-09",
    "closes": null,
    "continuous": null,
    "roles": [
@@ -3673,6 +3924,28 @@
    "agency": "Ennis Center for Children",
    "employer_type": "Private",
    "counties": [
+    "St. Clair"
+   ],
+   "city": "Port Huron",
+   "posted": "2026-12-09",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Program Supervisor (Adoption, Foster Care, Licensing)"
+   ],
+   "url": "https://recruiting.myapps.paychex.com/appone/MainInfoReq.asp?R_ID=7232694&B_ID=91&fid=1&SearchScreenID=26387&ssbgcolor=#FFFFFF",
+   "geo": [
+    [
+     42.9761,
+     -82.4334
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Supervisor",
+   "agency": "Ennis Center for Children",
+   "employer_type": "Private",
+   "counties": [
     "Saginaw"
    ],
    "city": "Saginaw",
@@ -3794,7 +4067,7 @@
     "Kalamazoo"
    ],
    "city": "Kalamazoo",
-   "posted": "2026-11-20",
+   "posted": "2026-12-09",
    "closes": null,
    "continuous": null,
    "roles": [
@@ -3816,7 +4089,7 @@
     "Kalamazoo"
    ],
    "city": "Kalamazoo",
-   "posted": "2026-11-10",
+   "posted": "2026-12-09",
    "closes": null,
    "continuous": null,
    "roles": [
@@ -4584,6 +4857,138 @@
     [
      42.9632,
      -85.6679
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Grand Traverse"
+   ],
+   "city": "Traverse City",
+   "posted": "2026-12-07",
+   "closes": "2026-12-16",
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Traverse-City-MI/Foster-Care-Case-Manager--Exempt-_R-100224",
+   "geo": [
+    [
+     44.7606,
+     -85.6166
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Otsego"
+   ],
+   "city": "Gaylord",
+   "posted": "2026-12-03",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Gaylord-MI/Foster-Care-Case-Manager_R-100079",
+   "geo": [
+    [
+     45.0275,
+     -84.6748
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Oakland"
+   ],
+   "city": "Bingham Farms",
+   "posted": "2026-12-02",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Bingham-Farms-MI/Foster-Care-Case-Manager_R-100274",
+   "geo": [
+    [
+     42.5159,
+     -83.2733
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Kent"
+   ],
+   "city": "Kentwood",
+   "posted": "2026-11-19",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Kentwood-MI/Foster-Care-Case-Manager_R-100182",
+   "geo": [
+    [
+     42.8695,
+     -85.6447
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Kalamazoo"
+   ],
+   "city": "Kalamazoo",
+   "posted": "2026-09-25",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Kalamazoo-MI/Foster-Care-Case-Manager_R-100096",
+   "geo": [
+    [
+     42.2917,
+     -85.5872
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Licensing Worker",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Grand Traverse"
+   ],
+   "city": "Traverse City",
+   "posted": "2026-12-07",
+   "closes": "2026-12-16",
+   "continuous": null,
+   "roles": [
+    "Foster Home Licensing/GROW Trainer"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Traverse-City-MI/Foster-Care-Licensing-Worker_R-100184",
+   "geo": [
+    [
+     44.7606,
+     -85.6166
     ]
    ]
   },
