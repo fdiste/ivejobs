@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:29:12+00:00",
+ "generated_at": "2026-12-12T04:19:13+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -132,7 +132,7 @@
    "type": "MDHHS",
    "status": "ok",
    "careers_url": "https://www.governmentjobs.com/careers/michigan/mdhhs",
-   "matched": 74
+   "matched": 73
   },
   {
    "name": "Adoption and Foster Care Specialists",
@@ -160,7 +160,7 @@
    "type": "Private",
    "careers_url": "https://arborcircle.org/careers/",
    "status": "ok",
-   "matched": 1
+   "matched": 0
   },
   {
    "name": "Axess Family Services (formerly Family & Community Services)",
@@ -2013,32 +2013,6 @@
    ]
   },
   {
-   "title": "Services Program Manager 14 - Western Wayne County",
-   "agency": "MDHHS",
-   "employer_type": "MDHHS",
-   "counties": [
-    "Wayne"
-   ],
-   "city": "Inkster",
-   "posted": "2026-12-03",
-   "closes": "2026-12-10",
-   "continuous": false,
-   "roles": [
-    "Services Program Manager 14- Children's Services Supervisor"
-   ],
-   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5567707-0",
-   "geo": [
-    [
-     42.2942,
-     -83.3099
-    ],
-    [
-     42.2682,
-     -83.2844
-    ]
-   ]
-  },
-  {
    "title": "Services Specialist 9-12 (Jackson County)",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
@@ -2809,28 +2783,6 @@
     [
      42.3316,
      -83.0466
-    ]
-   ]
-  },
-  {
-   "title": "Foster Care Case Manager",
-   "agency": "Arbor Circle",
-   "employer_type": "Private",
-   "counties": [
-    "Ottawa"
-   ],
-   "city": "Holland",
-   "posted": "2026-11-12",
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f175c0c8-c5e2-4ced-8685-c26636b79225&ccId=19000101_000001&jobId=575779&lang=en_US",
-   "geo": [
-    [
-     42.7876,
-     -86.1091
     ]
    ]
   },
