@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:53:45+00:00",
+ "generated_at": "2026-12-19T16:00:32+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -131,7 +131,7 @@
    "name": "MDHHS",
    "type": "MDHHS",
    "status": "error",
-   "error": "HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /SearchEngine/JobsFeed?agency=michigan (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7fb08758cec0>, 'Connection to www.governmentjobs.com timed out. (connect timeout=120)'))",
+   "error": "HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /SearchEngine/JobsFeed?agency=michigan (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7ff9faf8cec0>, 'Connection to www.governmentjobs.com timed out. (connect timeout=120)'))",
    "careers_url": "https://www.governmentjobs.com/careers/michigan/mdhhs",
    "matched": 0
   },
@@ -245,9 +245,8 @@
    "name": "Child & Family Services of Northwestern Michigan",
    "type": "Private",
    "careers_url": "https://www.cfsnwmi.org/careers",
-   "status": "error",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure.entertimeonline.com/ta/rest/ui/recruitment/companies/%7CChildFamily/job-requisitions?offset=0&size=100&sort=desc&ein_id=34326659&lang=en-US",
-   "matched": 0
+   "status": "ok",
+   "matched": 1
   },
   {
    "name": "Child & Family Services of the Upper Peninsula",
@@ -288,9 +287,8 @@
    "name": "Eagle Village",
    "type": "Private",
    "careers_url": "https://eaglevillage.org/careers/",
-   "status": "error",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure.entertimeonline.com/ta/rest/ui/recruitment/companies/%7C6146940/job-requisitions?offset=0&size=100&sort=desc&lang=en-US",
-   "matched": 0
+   "status": "ok",
+   "matched": 2
   },
   {
    "name": "Ennis Center for Children",
@@ -331,17 +329,15 @@
    "name": "Forever Families",
    "type": "Private",
    "careers_url": "https://www.forever-families.org/careers/",
-   "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.forever-families.org', port=443): Max retries exceeded with url: /careers/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.forever-families.org', port=443) at 0x7fb08756fb10>, 'Connection to www.forever-families.org timed out. (connect timeout=",
-   "matched": 0
+   "status": "ok",
+   "matched": 1
   },
   {
    "name": "Fostering Futures",
    "type": "Private",
    "careers_url": "https://www.ffkids.org/career",
-   "status": "error",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://www.ffkids.org/career",
-   "matched": 0
+   "status": "ok",
+   "matched": 1
   },
   {
    "name": "Fostering Solutions",
@@ -369,7 +365,7 @@
    "type": "Private",
    "careers_url": "https://grantmehope.org/employment/",
    "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='grantmehope.org', port=443): Max retries exceeded with url: /employment/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='grantmehope.org', port=443) at 0x7fb08756ee90>, 'Connection to grantmehope.org timed out. (connect timeout=45)'))",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='grantmehope.org', port=443): Max retries exceeded with url: /employment/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='grantmehope.org', port=443) at 0x7ff9faf66e90>, 'Connection to grantmehope.org timed out. (connect timeout=45)'))",
    "matched": 0
   },
   {
@@ -544,9 +540,8 @@
    "name": "Vista Maria",
    "type": "Private",
    "careers_url": "https://www.vistamaria.org/careers/",
-   "status": "error",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure3.entertimeonline.com/ta/rest/ui/recruitment/companies/%7C6128662/job-requisitions?offset=0&size=100&sort=desc&lang=en-US",
-   "matched": 0
+   "status": "ok",
+   "matched": 3
   },
   {
    "name": "Wedgwood Christian Services",
@@ -559,9 +554,8 @@
    "name": "Wellspring Lutheran Services",
    "type": "Private",
    "careers_url": "https://wellspringlutheran.com/careers",
-   "status": "error",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellspringlutheran.wd503.myworkdayjobs.com/wday/cxs/wellspringlutheran/Wellspring_Careers/jobs",
-   "matched": 0
+   "status": "ok",
+   "matched": 7
   },
   {
    "name": "West Michigan Partnership for Children",
@@ -588,8 +582,7 @@
    "name": "Bay Mills Indian Community",
    "type": "Tribal",
    "careers_url": "https://secure4.saashr.com/ta/6040066.careers?CareersSearch",
-   "status": "error",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://secure4.saashr.com/ta/rest/ui/recruitment/companies/%7C6040066/job-requisitions?offset=0&size=100&sort=desc&lang=en-US",
+   "status": "ok",
    "matched": 0
   },
   {
@@ -659,9 +652,8 @@
    "name": "Saginaw Chippewa Indian Tribe",
    "type": "Tribal",
    "careers_url": "https://www.sagchip.org/careers/",
-   "status": "error",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://sagchip.rec.pro.ukg.net/SAG1008SCIT/JobBoard/3125842b-c887-4ea3-97b4-d99a01a92a53/JobBoardView/LoadSearchResults",
-   "matched": 0
+   "status": "ok",
+   "matched": 1
   },
   {
    "name": "Sault Ste. Marie Tribe of Chippewa Indians",
@@ -1036,7 +1028,7 @@
     "Kalamazoo"
    ],
    "city": "Kalamazoo",
-   "posted": "2026-11-13",
+   "posted": "2026-12-18",
    "closes": null,
    "continuous": null,
    "roles": [
@@ -1243,6 +1235,28 @@
    ]
   },
   {
+   "title": "Foster Care Specialist",
+   "agency": "Child & Family Services of Northwestern Michigan",
+   "employer_type": "Private",
+   "counties": [
+    "Grand Traverse"
+   ],
+   "city": "Traverse City",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://secure.entertimeonline.com/ta/ChildFamily.careers?ShowJob=906117650",
+   "geo": [
+    [
+     44.7606,
+     -85.6166
+    ]
+   ]
+  },
+  {
    "title": "Child Welfare Supervisor",
    "agency": "D.A. Blodgett-St. John's",
    "employer_type": "Private",
@@ -1261,6 +1275,51 @@
     [
      42.9632,
      -85.6679
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Licensing Coordinator",
+   "agency": "Eagle Village",
+   "employer_type": "Private",
+   "counties": [
+    "Osceola"
+   ],
+   "city": "Hersey",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Home Licensing/GROW Trainer"
+   ],
+   "url": "https://secure.entertimeonline.com/ta/6146940.careers?ShowJob=772167201",
+   "geo": [
+    [
+     43.8486,
+     -85.4445
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care/Adoption Case Manager",
+   "agency": "Eagle Village",
+   "employer_type": "Private",
+   "counties": [
+    "Osceola"
+   ],
+   "city": "Hersey",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker",
+    "Adoption Worker"
+   ],
+   "url": "https://secure.entertimeonline.com/ta/6146940.careers?ShowJob=772185600",
+   "geo": [
+    [
+     43.8486,
+     -85.4445
     ]
    ]
   },
@@ -1645,6 +1704,43 @@
      -85.5872
     ]
    ]
+  },
+  {
+   "title": "Foster Care Specialist",
+   "agency": "Forever Families",
+   "employer_type": "Private",
+   "counties": [
+    "Wayne"
+   ],
+   "city": "Livonia",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://www.forever-families.org/careers/",
+   "geo": [
+    [
+     42.3684,
+     -83.3527
+    ]
+   ]
+  },
+  {
+   "title": "foster care case manager",
+   "agency": "Fostering Futures",
+   "employer_type": "Private",
+   "counties": [],
+   "city": null,
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://www.ffkids.org/career",
+   "geo": []
   },
   {
    "title": "Foster Care Case Manager",
@@ -2264,6 +2360,72 @@
    ]
   },
   {
+   "title": "Adoption Specialist - BA",
+   "agency": "Vista Maria",
+   "employer_type": "Private",
+   "counties": [
+    "Wayne"
+   ],
+   "city": "Dearborn Heights",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Adoption Worker"
+   ],
+   "url": "https://secure3.entertimeonline.com/ta/6128662.careers?ShowJob=855861123",
+   "geo": [
+    [
+     42.337,
+     -83.2733
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Specialist - BA",
+   "agency": "Vista Maria",
+   "employer_type": "Private",
+   "counties": [
+    "Wayne"
+   ],
+   "city": "Dearborn Heights",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://secure3.entertimeonline.com/ta/6128662.careers?ShowJob=839087310",
+   "geo": [
+    [
+     42.337,
+     -83.2733
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Supervisor",
+   "agency": "Vista Maria",
+   "employer_type": "Private",
+   "counties": [
+    "Wayne"
+   ],
+   "city": "Dearborn Heights",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Program Supervisor (Adoption, Foster Care, Licensing)"
+   ],
+   "url": "https://secure3.entertimeonline.com/ta/6128662.careers?ShowJob=855874368",
+   "geo": [
+    [
+     42.337,
+     -83.2733
+    ]
+   ]
+  },
+  {
    "title": "Case Manager (Unaccompanied Minors Program)",
    "agency": "Wedgwood Christian Services",
    "employer_type": "Private",
@@ -2282,6 +2444,160 @@
     [
      42.9632,
      -85.6679
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Grand Traverse"
+   ],
+   "city": "Traverse City",
+   "posted": "2026-12-18",
+   "closes": "2026-12-30",
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Traverse-City-MI/Foster-Care-Case-Manager--Exempt-_R-100224",
+   "geo": [
+    [
+     44.7606,
+     -85.6166
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Oakland"
+   ],
+   "city": "Bingham Farms",
+   "posted": "2026-12-15",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Bingham-Farms-MI/Foster-Care-Case-Manager_R-100313",
+   "geo": [
+    [
+     42.5159,
+     -83.2733
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Otsego"
+   ],
+   "city": "Gaylord",
+   "posted": "2026-12-15",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Gaylord-MI/Foster-Care-Case-Manager_R-100079",
+   "geo": [
+    [
+     45.0275,
+     -84.6748
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Kent"
+   ],
+   "city": "Kentwood",
+   "posted": "2026-11-19",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Kentwood-MI/Foster-Care-Case-Manager_R-100182",
+   "geo": [
+    [
+     42.8695,
+     -85.6447
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Kalamazoo"
+   ],
+   "city": "Kalamazoo",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Kalamazoo-MI/Foster-Care-Case-Manager_R-100096",
+   "geo": [
+    [
+     42.2917,
+     -85.5872
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Licensing Worker",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Grand Traverse"
+   ],
+   "city": "Traverse City",
+   "posted": "2026-12-18",
+   "closes": "2026-12-30",
+   "continuous": null,
+   "roles": [
+    "Foster Home Licensing/GROW Trainer"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Traverse-City-MI/Foster-Care-Licensing-Worker_R-100184",
+   "geo": [
+    [
+     44.7606,
+     -85.6166
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Licensing Worker",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Ingham"
+   ],
+   "city": "Lansing",
+   "posted": "2026-12-18",
+   "closes": "2026-12-29",
+   "continuous": null,
+   "roles": [
+    "Foster Home Licensing/GROW Trainer"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Lansing-MI/Foster-Care-Licensing-Worker_R-100293",
+   "geo": [
+    [
+     42.7338,
+     -84.5546
     ]
    ]
   },
@@ -2392,6 +2708,28 @@
     [
      42.4933,
      -83.0063
+    ]
+   ]
+  },
+  {
+   "title": "TO Anishnaabeg Child and Family Services (ACFS) Supervisor",
+   "agency": "Saginaw Chippewa Indian Tribe",
+   "employer_type": "Tribal",
+   "counties": [
+    "Isabella"
+   ],
+   "city": "Mt Pleasant",
+   "posted": "2026-10-02",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Program Supervisor (Adoption, Foster Care, Licensing, CPS)"
+   ],
+   "url": "https://sagchip.rec.pro.ukg.net/SAG1008SCIT/JobBoard/3125842b-c887-4ea3-97b4-d99a01a92a53/OpportunityDetail?opportunityId=8679c554-1ba6-4706-9c5c-67d798043d2d",
+   "geo": [
+    [
+     43.5976,
+     -84.7668
     ]
    ]
   }
