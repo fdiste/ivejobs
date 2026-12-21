@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:13:00+00:00",
+ "generated_at": "2026-12-21T20:18:19+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -146,7 +146,7 @@
    "type": "Private",
    "careers_url": "https://jobs.appone.com/adoptionoptioninc",
    "status": "ok",
-   "matched": 3
+   "matched": 5
   },
   {
    "name": "American Adoptions",
@@ -223,7 +223,7 @@
    "type": "Private",
    "careers_url": "https://ccwestmi.org/careers/",
    "status": "error",
-   "error": "HTTPError: 504 Server Error: Gateway Time-out for url: https://careers-ccwestmi.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
+   "error": "ConnectionError: HTTPSConnectionPool(host='careers-ccwestmi.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-ccwestmi.icims.com', port=443): Failed to resolve 'careers-ccwestmi.icims.com' ([Errno -2",
    "matched": 0
   },
   {
@@ -2777,6 +2777,50 @@
    ]
   },
   {
+   "title": "Foster Care-Adoption Supervisor",
+   "agency": "Adoption Option",
+   "employer_type": "Private",
+   "counties": [
+    "Wayne"
+   ],
+   "city": "Detroit",
+   "posted": "2026-12-21",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Program Supervisor (Adoption, Foster Care, Licensing)"
+   ],
+   "url": "https://apply.appone.com/job/6b296e1d7510340ef730bd3b",
+   "geo": [
+    [
+     42.3316,
+     -83.0466
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care-Adoption Supervisor",
+   "agency": "Adoption Option",
+   "employer_type": "Private",
+   "counties": [
+    "Midland"
+   ],
+   "city": "Midland",
+   "posted": "2026-12-21",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Program Supervisor (Adoption, Foster Care, Licensing)"
+   ],
+   "url": "https://apply.appone.com/job/6b296dd12d65b49a6cf83bd7",
+   "geo": [
+    [
+     43.6156,
+     -84.2472
+    ]
+   ]
+  },
+  {
    "title": "Foster Care/Adoption Specialist",
    "agency": "Adoption Option",
    "employer_type": "Private",
@@ -2983,6 +3027,28 @@
    "agency": "Bethany Christian Services",
    "employer_type": "Private",
    "counties": [
+    "Kalamazoo"
+   ],
+   "city": "Kalamazoo",
+   "posted": "2026-12-21",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://recruiting2.ultipro.com/BET1001BTHCS/JobBoard/855728a0-f315-46e7-8c3d-e7994a0f4190/OpportunityDetail?opportunityId=06778f17-f618-4b9c-8990-dcd5905ba6ee",
+   "geo": [
+    [
+     42.2917,
+     -85.5872
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Bethany Christian Services",
+   "employer_type": "Private",
+   "counties": [
     "Muskegon"
    ],
    "city": "Muskegon",
@@ -3041,28 +3107,6 @@
     [
      42.1167,
      -86.4542
-    ]
-   ]
-  },
-  {
-   "title": "Foster Care Case Manager",
-   "agency": "Bethany Christian Services",
-   "employer_type": "Private",
-   "counties": [
-    "Kalamazoo"
-   ],
-   "city": "Kalamazoo",
-   "posted": "2026-12-10",
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://recruiting2.ultipro.com/BET1001BTHCS/JobBoard/855728a0-f315-46e7-8c3d-e7994a0f4190/OpportunityDetail?opportunityId=06778f17-f618-4b9c-8990-dcd5905ba6ee",
-   "geo": [
-    [
-     42.2917,
-     -85.5872
     ]
    ]
   },
@@ -3398,7 +3442,7 @@
     "Kent"
    ],
    "city": "Grand Rapids",
-   "posted": "2026-12-17",
+   "posted": "2026-12-21",
    "closes": null,
    "continuous": null,
    "roles": [
