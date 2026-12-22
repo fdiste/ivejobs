@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T20:18:19+00:00",
+ "generated_at": "2026-12-22T18:00:52+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -174,7 +174,7 @@
    "type": "Private",
    "careers_url": "https://bethany.org/about-us/careers",
    "status": "ok",
-   "matched": 12
+   "matched": 11
   },
   {
    "name": "Catholic Charities Diocese of Kalamazoo",
@@ -490,7 +490,7 @@
    "type": "Private",
    "careers_url": "https://samaritas.org/apply-now/",
    "status": "ok",
-   "matched": 6
+   "matched": 7
   },
   {
    "name": "Spaulding for Children",
@@ -504,7 +504,7 @@
    "type": "Private",
    "careers_url": "https://www.spectrumhuman.org/join-our-team/",
    "status": "ok",
-   "matched": 3
+   "matched": 2
   },
   {
    "name": "Staircase Youth Services",
@@ -3071,28 +3071,6 @@
    "agency": "Bethany Christian Services",
    "employer_type": "Private",
    "counties": [
-    "Kent"
-   ],
-   "city": "Grand Rapids",
-   "posted": "2026-12-17",
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://recruiting2.ultipro.com/BET1001BTHCS/JobBoard/855728a0-f315-46e7-8c3d-e7994a0f4190/OpportunityDetail?opportunityId=63062c87-f955-46a0-bd71-5aa89c8cba9c",
-   "geo": [
-    [
-     42.9632,
-     -85.6679
-    ]
-   ]
-  },
-  {
-   "title": "Foster Care Case Manager",
-   "agency": "Bethany Christian Services",
-   "employer_type": "Private",
-   "counties": [
     "Berrien"
    ],
    "city": "Benton Harbor",
@@ -4325,6 +4303,45 @@
    "roles": [
     "Foster Care Worker"
    ],
+   "url": "https://samaritas.clearcompany.com/careers/jobs/4f40c515-d9fa-f902-5c93-a59bcc527b2f",
+   "geo": [
+    [
+     42.9632,
+     -85.6679
+    ],
+    [
+     43.1197,
+     -85.5596
+    ],
+    [
+     42.9336,
+     -85.3419
+    ],
+    [
+     42.7891,
+     -85.5163
+    ],
+    [
+     42.8709,
+     -85.8652
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager - Full Time - Grand Rapids, MI",
+   "agency": "Samaritas",
+   "employer_type": "Private",
+   "counties": [
+    "Kent",
+    "Ottawa"
+   ],
+   "city": "Grand Rapids, Rockford, Lowell, Caledonia, Hudsonville",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
    "url": "https://samaritas.clearcompany.com/careers/jobs/7d855dec-7577-e6de-363e-175f7154d7d7",
    "geo": [
     [
@@ -4457,28 +4474,6 @@
     "Foster Care Worker"
    ],
    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91bbebc7-f6ad-4656-9849-3d9c8c414c32&ccId=19000101_000001&jobId=525014&lang=en_US",
-   "geo": [
-    [
-     42.3238,
-     -83.4005
-    ]
-   ]
-  },
-  {
-   "title": "Case Manager",
-   "agency": "Spectrum Human Services",
-   "employer_type": "Private",
-   "counties": [
-    "Wayne"
-   ],
-   "city": "Westland",
-   "posted": "2026-12-14",
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91bbebc7-f6ad-4656-9849-3d9c8c414c32&ccId=19000101_000001&jobId=525280&lang=en_US",
    "geo": [
     [
      42.3238,
