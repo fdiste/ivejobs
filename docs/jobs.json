@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:00:52+00:00",
+ "generated_at": "2026-12-23T17:57:05+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -132,7 +132,7 @@
    "type": "MDHHS",
    "status": "ok",
    "careers_url": "https://www.governmentjobs.com/careers/michigan/mdhhs",
-   "matched": 75
+   "matched": 73
   },
   {
    "name": "Adoption and Foster Care Specialists",
@@ -167,14 +167,14 @@
    "type": "Private",
    "careers_url": "https://axessfamilyservices.org/join/",
    "status": "ok",
-   "matched": 5
+   "matched": 4
   },
   {
    "name": "Bethany Christian Services",
    "type": "Private",
    "careers_url": "https://bethany.org/about-us/careers",
    "status": "ok",
-   "matched": 11
+   "matched": 10
   },
   {
    "name": "Catholic Charities Diocese of Kalamazoo",
@@ -188,7 +188,7 @@
    "type": "Private",
    "careers_url": "https://catholiccharitiesiec.org/careers/",
    "status": "ok",
-   "matched": 2
+   "matched": 1
   },
   {
    "name": "Catholic Charities of Jackson, Lenawee & Hillsdale",
@@ -413,7 +413,7 @@
    "type": "Private",
    "careers_url": "https://judsoncenter.org/careers-and-jobs/open-positions/",
    "status": "ok",
-   "matched": 8
+   "matched": 7
   },
   {
    "name": "Lifeline Children's Services",
@@ -490,7 +490,7 @@
    "type": "Private",
    "careers_url": "https://samaritas.org/apply-now/",
    "status": "ok",
-   "matched": 7
+   "matched": 6
   },
   {
    "name": "Spaulding for Children",
@@ -1094,7 +1094,7 @@
     "Cheboygan"
    ],
    "city": "Cheboygan",
-   "posted": "2026-12-15",
+   "posted": "2026-12-23",
    "closes": null,
    "continuous": true,
    "roles": [
@@ -1912,7 +1912,7 @@
     "Presque Isle"
    ],
    "city": "Rogers City",
-   "posted": "2026-12-01",
+   "posted": "2026-12-23",
    "closes": null,
    "continuous": true,
    "roles": [
@@ -1984,37 +1984,6 @@
     [
      46.1903,
      -86.1834
-    ]
-   ]
-  },
-  {
-   "title": "Services Program Manager 14 - Grand Traverse/Leelanau County",
-   "agency": "MDHHS",
-   "employer_type": "MDHHS",
-   "counties": [
-    "Grand Traverse",
-    "Leelanau"
-   ],
-   "city": "Traverse City",
-   "posted": "2026-12-15",
-   "closes": "2026-12-22",
-   "continuous": false,
-   "roles": [
-    "Services Program Manager 14- Children's Services Supervisor"
-   ],
-   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5580854-0",
-   "geo": [
-    [
-     44.7606,
-     -85.6166
-    ],
-    [
-     44.7162,
-     -85.5522
-    ],
-    [
-     44.8879,
-     -85.812
     ]
    ]
   },
@@ -2545,32 +2514,6 @@
    ]
   },
   {
-   "title": "Services Specialist Assistant FTS 8-E10 - Menominee",
-   "agency": "MDHHS",
-   "employer_type": "MDHHS",
-   "counties": [
-    "Menominee"
-   ],
-   "city": "Menominee",
-   "posted": "2026-12-15",
-   "closes": "2026-12-22",
-   "continuous": false,
-   "roles": [
-    "Services Specialist Assistant 8-10 (Family Teams Support)"
-   ],
-   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5339505-0",
-   "geo": [
-    [
-     45.1077,
-     -87.6145
-    ],
-    [
-     45.5786,
-     -87.5622
-    ]
-   ]
-  },
-  {
    "title": "Services Specialist Assistant FTS 8-E10 - Shiawassee/Gratiot",
    "agency": "MDHHS",
    "employer_type": "MDHHS",
@@ -2955,21 +2898,21 @@
    ]
   },
   {
-   "title": "Social Service Worker, Foster Care - Family Adoption Consultants, AFS - Full-Time",
+   "title": "Social Service Worker, Foster Care - Family Adoption Consultants, Macomb/Sterling Heights Office - Full-Time",
    "agency": "Axess Family Services (formerly Family & Community Services)",
    "employer_type": "Private",
    "counties": [
     "Macomb"
    ],
    "city": "Sterling Heights",
-   "posted": "2026-11-24",
+   "posted": "2026-12-22",
    "closes": null,
    "continuous": null,
    "roles": [
     "Foster Care Worker",
     "Adoption Worker"
    ],
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3761377",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752370",
    "geo": [
     [
      42.5803,
@@ -2997,28 +2940,6 @@
     [
      41.9145,
      -83.3968
-    ]
-   ]
-  },
-  {
-   "title": "Social Service Worker-Foster Care",
-   "agency": "Axess Family Services (formerly Family & Community Services)",
-   "employer_type": "Private",
-   "counties": [
-    "Macomb"
-   ],
-   "city": "Sterling Heights",
-   "posted": "2026-11-24",
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4227173",
-   "geo": [
-    [
-     42.5803,
-     -83.0302
     ]
    ]
   },
@@ -3221,29 +3142,6 @@
    ]
   },
   {
-   "title": "Refugee Foster Care Case Manager",
-   "agency": "Bethany Christian Services",
-   "employer_type": "Private",
-   "counties": [
-    "Kalamazoo"
-   ],
-   "city": "Kalamazoo",
-   "posted": "2026-10-20",
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker",
-    "Unaccompanied Refugee Minor Caseworker"
-   ],
-   "url": "https://recruiting2.ultipro.com/BET1001BTHCS/JobBoard/855728a0-f315-46e7-8c3d-e7994a0f4190/OpportunityDetail?opportunityId=ea615bd4-28bf-425c-91c3-503a7c208653",
-   "geo": [
-    [
-     42.2917,
-     -85.5872
-    ]
-   ]
-  },
-  {
    "title": "Refugee Group Home Unit Supervisor",
    "agency": "Bethany Christian Services",
    "employer_type": "Private",
@@ -3302,28 +3200,6 @@
     "Foster Care Worker"
    ],
    "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c681b199c90181f9436d4c20e0&id=8a78859fa2397f4601a25189dee77366&source=&lang=en",
-   "geo": [
-    [
-     42.7338,
-     -84.5546
-    ]
-   ]
-  },
-  {
-   "title": "Foster Care Case Manager",
-   "agency": "Catholic Charities of Ingham, Eaton & Clinton (St. Vincent)",
-   "employer_type": "Private",
-   "counties": [
-    "Ingham"
-   ],
-   "city": "Lansing",
-   "posted": null,
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c681b199c90181f9436d4c20e0&id=8a78879e9b137690019bdc6ead6b4226&source=&lang=en",
    "geo": [
     [
      42.7338,
@@ -4053,28 +3929,6 @@
    ]
   },
   {
-   "title": "GROW Coordinator",
-   "agency": "Judson Center",
-   "employer_type": "Private",
-   "counties": [
-    "Wayne"
-   ],
-   "city": "Dearborn",
-   "posted": null,
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Home Licensing/GROW Trainer"
-   ],
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a78826755c3a6740155cbced31805fb&id=8a7887a8a18473d601a188ecbe0a170a&source=&lang=en",
-   "geo": [
-    [
-     42.3223,
-     -83.1763
-    ]
-   ]
-  },
-  {
    "title": "GROW Trainer",
    "agency": "Judson Center",
    "employer_type": "Private",
@@ -4363,41 +4217,6 @@
     [
      42.8709,
      -85.8652
-    ]
-   ]
-  },
-  {
-   "title": "Foster Care Case Manager - Team 3",
-   "agency": "Samaritas",
-   "employer_type": "Private",
-   "counties": [
-    "Kalamazoo",
-    "Van Buren"
-   ],
-   "city": "Kalamazoo, Portage, Paw Paw, Hartford",
-   "posted": null,
-   "closes": null,
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://samaritas.clearcompany.com/careers/jobs/b62f2eea-5a37-2993-907a-9ef2719cafc2",
-   "geo": [
-    [
-     42.2917,
-     -85.5872
-    ],
-    [
-     42.2012,
-     -85.58
-    ],
-    [
-     42.2178,
-     -85.8911
-    ],
-    [
-     42.2067,
-     -86.1667
     ]
    ]
   },
