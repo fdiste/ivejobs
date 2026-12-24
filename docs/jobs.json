@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:57:05+00:00",
+ "generated_at": "2026-12-24T17:49:06+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -132,7 +132,7 @@
    "type": "MDHHS",
    "status": "ok",
    "careers_url": "https://www.governmentjobs.com/careers/michigan/mdhhs",
-   "matched": 73
+   "matched": 74
   },
   {
    "name": "Adoption and Foster Care Specialists",
@@ -552,9 +552,8 @@
    "name": "Wellspring Lutheran Services",
    "type": "Private",
    "careers_url": "https://wellspringlutheran.com/careers",
-   "status": "error",
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellspringlutheran.wd503.myworkdayjobs.com/wday/cxs/wellspringlutheran/Wellspring_Careers/jobs",
-   "matched": 0
+   "status": "ok",
+   "matched": 7
   },
   {
    "name": "West Michigan Partnership for Children",
@@ -663,6 +662,32 @@
   }
  ],
  "jobs": [
+  {
+   "title": "Adult SS 9-12",
+   "agency": "MDHHS",
+   "employer_type": "MDHHS",
+   "counties": [
+    "Lake"
+   ],
+   "city": "Baldwin",
+   "posted": "2026-12-23",
+   "closes": "2027-01-06",
+   "continuous": false,
+   "roles": [
+    "Services Specialist 9-11 (CPS Investigator/On Going)"
+   ],
+   "url": "https://www.governmentjobs.com/careers/michigan/jobs/5590267-0",
+   "geo": [
+    [
+     43.9011,
+     -85.8517
+    ],
+    [
+     43.97,
+     -85.7885
+    ]
+   ]
+  },
   {
    "title": "Alger County Case Manager - Specialist 9-12",
    "agency": "MDHHS",
@@ -4157,7 +4182,7 @@
    "roles": [
     "Foster Care Worker"
    ],
-   "url": "https://samaritas.clearcompany.com/careers/jobs/4f40c515-d9fa-f902-5c93-a59bcc527b2f",
+   "url": "https://samaritas.clearcompany.com/careers/jobs/6a55de50-17ef-ba99-ce83-c0371d113546",
    "geo": [
     [
      42.9632,
@@ -4451,6 +4476,153 @@
     [
      42.9632,
      -85.6679
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Grand Traverse"
+   ],
+   "city": "Traverse City",
+   "posted": "2026-12-18",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Traverse-City-MI/Foster-Care-Case-Manager--Exempt-_R-100224",
+   "geo": [
+    [
+     44.7606,
+     -85.6166
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Oakland"
+   ],
+   "city": "Bingham Farms",
+   "posted": "2026-12-15",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Bingham-Farms-MI/Foster-Care-Case-Manager_R-100313",
+   "geo": [
+    [
+     42.5159,
+     -83.2733
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Otsego"
+   ],
+   "city": "Gaylord",
+   "posted": "2026-12-15",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Gaylord-MI/Foster-Care-Case-Manager_R-100079",
+   "geo": [
+    [
+     45.0275,
+     -84.6748
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Kent"
+   ],
+   "city": "Kentwood",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Kentwood-MI/Foster-Care-Case-Manager_R-100182",
+   "geo": [
+    [
+     42.8695,
+     -85.6447
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Kalamazoo"
+   ],
+   "city": "Kalamazoo",
+   "posted": null,
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Kalamazoo-MI/Foster-Care-Case-Manager_R-100096",
+   "geo": [
+    [
+     42.2917,
+     -85.5872
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Licensing Worker",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [],
+   "city": null,
+   "posted": "2026-12-18",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Home Licensing/GROW Trainer"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Traverse-City-MI/Foster-Care-Licensing-Worker_R-100184",
+   "geo": []
+  },
+  {
+   "title": "Foster Care Licensing Worker",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
+    "Ingham"
+   ],
+   "city": "Lansing",
+   "posted": "2026-12-18",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Home Licensing/GROW Trainer"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Lansing-MI/Foster-Care-Licensing-Worker_R-100293",
+   "geo": [
+    [
+     42.7338,
+     -84.5546
     ]
    ]
   },
