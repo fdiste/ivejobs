@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:56:02+00:00",
+ "generated_at": "2026-12-30T23:15:37+00:00",
  "eligible": {
   "source": "https://michildwelfare.org/employment/",
   "fetched_at": "2026-11-16T23:40:14+00:00",
@@ -308,7 +308,7 @@
    "type": "Private",
    "careers_url": "https://fcsource.org/careers/",
    "status": "ok",
-   "matched": 2
+   "matched": 3
   },
   {
    "name": "Family Service & Children's Aid (Jackson)",
@@ -1245,7 +1245,7 @@
     "Menominee"
    ],
    "city": "Escanaba",
-   "posted": "2026-12-07",
+   "posted": "2026-12-29",
    "closes": null,
    "continuous": true,
    "roles": [
@@ -3715,6 +3715,28 @@
    ]
   },
   {
+   "title": "Foster Care Practice Specialist",
+   "agency": "Family & Children Services (Kalamazoo)",
+   "employer_type": "Private",
+   "counties": [
+    "Kalamazoo"
+   ],
+   "city": "Kalamazoo",
+   "posted": "2026-12-29",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761548",
+   "geo": [
+    [
+     42.2917,
+     -85.5872
+    ]
+   ]
+  },
+  {
    "title": "Foster Care Supervisor",
    "agency": "Family & Children Services (Kalamazoo)",
    "employer_type": "Private",
@@ -4414,33 +4436,11 @@
    "agency": "Wellspring Lutheran Services",
    "employer_type": "Private",
    "counties": [
-    "Otsego"
-   ],
-   "city": "Gaylord",
-   "posted": "2026-12-29",
-   "closes": "2027-01-08",
-   "continuous": null,
-   "roles": [
-    "Foster Care Worker"
-   ],
-   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Gaylord-MI/Foster-Care-Case-Manager_R-100079",
-   "geo": [
-    [
-     45.0275,
-     -84.6748
-    ]
-   ]
-  },
-  {
-   "title": "Foster Care Case Manager",
-   "agency": "Wellspring Lutheran Services",
-   "employer_type": "Private",
-   "counties": [
     "Oakland"
    ],
    "city": "Bingham Farms",
-   "posted": "2026-12-29",
-   "closes": "2027-01-08",
+   "posted": "2026-12-30",
+   "closes": null,
    "continuous": null,
    "roles": [
     "Foster Care Worker"
@@ -4458,10 +4458,32 @@
    "agency": "Wellspring Lutheran Services",
    "employer_type": "Private",
    "counties": [
+    "Otsego"
+   ],
+   "city": "Gaylord",
+   "posted": "2026-12-30",
+   "closes": null,
+   "continuous": null,
+   "roles": [
+    "Foster Care Worker"
+   ],
+   "url": "https://wellspringlutheran.wd503.myworkdayjobs.com/Wellspring_Careers/job/Gaylord-MI/Foster-Care-Case-Manager_R-100079",
+   "geo": [
+    [
+     45.0275,
+     -84.6748
+    ]
+   ]
+  },
+  {
+   "title": "Foster Care Case Manager",
+   "agency": "Wellspring Lutheran Services",
+   "employer_type": "Private",
+   "counties": [
     "Grand Traverse"
    ],
    "city": "Traverse City",
-   "posted": "2026-12-18",
+   "posted": "2026-12-30",
    "closes": null,
    "continuous": null,
    "roles": [
@@ -4525,7 +4547,7 @@
    "employer_type": "Private",
    "counties": [],
    "city": null,
-   "posted": "2026-12-18",
+   "posted": "2026-12-30",
    "closes": null,
    "continuous": null,
    "roles": [
